@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.db
+.streamlit/
+.pytest_cache/
+data/logs_eval.csv
+*.egg-info/
+.venv/
+venv/

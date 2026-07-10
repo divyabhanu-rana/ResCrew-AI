@@ -1,0 +1,6 @@
+case_id,report_text,expected_type,expected_urgency
+C001,"Family of 5 trapped on roof in Kullu, water rising fast, need rescue NOW",rescue,critical
+C002,"We've been without clean drinking water for 2 days near Mandi, about 40 people here",water,high
+C003,"Several elderly residents in Shimla need medical attention, running low on insulin",medical,high
+C004,"About 15 families near Dharamshala lost their homes, sleeping outside, need shelter urgently",shelter,high
+C005,"Power has been out for a week in Kullu, generators would help but not urgent",power,low

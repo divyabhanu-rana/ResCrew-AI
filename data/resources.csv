@@ -1,0 +1,16 @@
+resource_id,type,quantity,location,lat,lon,status
+R001,water,500,Mandi,31.7084,76.9319,available
+R002,food,300,Mandi,31.7084,76.9319,available
+R003,shelter,50,Kullu,31.9576,77.1095,available
+R004,medical,20,Shimla,31.1048,77.1734,available
+R005,rescue,10,Kullu,31.9576,77.1095,available
+R006,water,1000,Shimla,31.1048,77.1734,available
+R007,shelter,80,Dharamshala,32.2190,76.3234,available
+R008,food,150,Manali,32.2432,77.1892,available
+R009,medical,15,Mandi,31.7084,76.9319,reserved
+R010,power,25,Kullu,31.9576,77.1095,available
+R011,sanitation,40,Mandi,31.7084,76.9319,available
+R012,clothing,200,Shimla,31.1048,77.1734,available
+R013,transport,8,Dharamshala,32.2190,76.3234,available
+R014,rescue,5,Manali,32.2432,77.1892,available
+R015,water,300,Dharamshala,32.2190,76.3234,dispatched

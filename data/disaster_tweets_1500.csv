@@ -1,0 +1,1501 @@
+tweet_id,text,location_hint
+T0001,"Roads blocked in Dharamshala, residents need water ASAP #Emergency",Dharamshala
+T0002,HELP need medicine urgently for 36 people stuck near Dharamshala #SOS,Dharamshala
+T0003,heavy rain has isolated villages near Shimla. Require doctor immediately #disaster,Shimla
+T0004,"Roads blocked in Rampur, residents need doctor ASAP #Rescue",Rampur
+T0005,Urgent appeal from Rampur: need shelter for nearly 130 affected people #HelpNeeded,Rampur
+T0006,Urgent appeal from Dharamshala: need food for nearly 203 affected people #FloodRelief,Dharamshala
+T0007,"294 people stranded after flood near Baijnath, immediate ambulance required #Relief",Baijnath
+T0008,"118 people stranded after road collapse near Nahan, immediate food required #HimachalFloods",Nahan
+T0009,"Medical camp in Kullu running out of medicine, patients waiting #Rescue",Kullu
+T0010,"Roads blocked in Dharamshala, residents need blankets ASAP #Relief",Dharamshala
+T0011,Relief camp in Palampur reports shortage of shelter for 56 survivors #Rescue,Palampur
+T0012,Volunteers requested in Chamba. Need baby food after heavy rain #HelpNeeded,Chamba
+T0013,"Medical camp in Kangra running out of sanitation kits, patients waiting #HimachalFloods",Kangra
+T0014,"157 people stranded after bridge collapse near Kullu, immediate generator required #SOS",Kullu
+T0015,Volunteers requested in Bilaspur. Need sanitation kits after bridge collapse #Emergency,Bilaspur
+T0016,road collapse has isolated villages near Rohru. Require medical supplies immediately #HelpNeeded,Rohru
+T0017,"Medical camp in Sundernagar running out of ambulance, patients waiting #SOS",Sundernagar
+T0018,"44 people stranded after storm near Manali, immediate baby food required #FloodRelief",Manali
+T0019,Volunteers requested in Manali. Need medicine after cloudburst #SOS,Manali
+T0020,"25 people stranded after storm near Nahan, immediate oxygen cylinders required #Rescue",Nahan
+T0021,Families displaced near Sundernagar require generator immediately #HimachalFloods,Sundernagar
+T0022,storm has isolated villages near Rampur. Require medical supplies immediately #disaster,Rampur
+T0023,Relief camp in Chamba reports shortage of baby food for 279 survivors #Rescue,Chamba
+T0024,bridge collapse has isolated villages near Bilaspur. Require medical supplies immediately #HelpNeeded,Bilaspur
+T0025,"29 people stranded after bridge collapse near Mandi, immediate oxygen cylinders required #Relief",Mandi
+T0026,"Medical camp in Palampur running out of sanitation kits, patients waiting #Emergency",Palampur
+T0027,landslide has isolated villages near Jogindernagar. Require food immediately #Relief,Jogindernagar
+T0028,storm has isolated villages near Manali. Require medical supplies immediately #HelpNeeded,Manali
+T0029,Volunteers requested in Baijnath. Need blankets after heavy rain #Emergency,Baijnath
+T0030,"Medical camp in Palampur running out of transport, patients waiting #FloodRelief",Palampur
+T0031,HELP need shelter urgently for 132 people stuck near Shimla #Emergency,Shimla
+T0032,HELP need rescue team urgently for 54 people stuck near Shimla #Emergency,Shimla
+T0033,"Medical camp in Una running out of food, patients waiting #Rescue",Una
+T0034,Volunteers requested in Sundernagar. Need medical supplies after storm #Emergency,Sundernagar
+T0035,Volunteers requested in Bilaspur. Need food after landslide #SOS,Bilaspur
+T0036,Volunteers requested in Rampur. Need transport after flood #FloodRelief,Rampur
+T0037,"Medical camp in Una running out of generator, patients waiting #Emergency",Una
+T0038,Families displaced near Sundernagar require transport immediately #SOS,Sundernagar
+T0039,HELP need doctor urgently for 70 people stuck near Rohru #Relief,Rohru
+T0040,"Roads blocked in Sundernagar, residents need fuel ASAP #FloodRelief",Sundernagar
+T0041,HELP need transport urgently for 225 people stuck near Rampur #Emergency,Rampur
+T0042,"Children and elderly trapped near Chamba, requesting blankets urgently #SOS",Chamba
+T0043,Families displaced near Solan require blankets immediately #HelpNeeded,Solan
+T0044,HELP need water urgently for 49 people stuck near Bilaspur #HimachalFloods,Bilaspur
+T0045,"280 people stranded after cloudburst near Jogindernagar, immediate transport required #disaster",Jogindernagar
+T0046,"226 people stranded after landslide near Chamba, immediate food required #Emergency",Chamba
+T0047,Relief camp in Jogindernagar reports shortage of doctor for 234 survivors #FloodRelief,Jogindernagar
+T0048,Urgent appeal from Jogindernagar: need baby food for nearly 124 affected people #Rescue,Jogindernagar
+T0049,"Children and elderly trapped near Hamirpur, requesting ambulance urgently #HelpNeeded",Hamirpur
+T0050,Relief camp in Una reports shortage of sanitation kits for 254 survivors #disaster,Una
+T0051,Families displaced near Jogindernagar require food immediately #Emergency,Jogindernagar
+T0052,Urgent appeal from Manali: need sanitation kits for nearly 145 affected people #FloodRelief,Manali
+T0053,HELP need medical supplies urgently for 290 people stuck near Solan #Rescue,Solan
+T0054,"155 people stranded after landslide near Sundernagar, immediate ambulance required #HelpNeeded",Sundernagar
+T0055,Relief camp in Dharamshala reports shortage of rescue team for 164 survivors #Rescue,Dharamshala
+T0056,bridge collapse has isolated villages near Bilaspur. Require rescue team immediately #Emergency,Bilaspur
+T0057,Families displaced near Keylong require ambulance immediately #FloodRelief,Keylong
+T0058,"Roads blocked in Kullu, residents need water ASAP #HelpNeeded",Kullu
+T0059,"77 people stranded after flash flood near Rohru, immediate baby food required #disaster",Rohru
+T0060,Volunteers requested in Manali. Need baby food after flood #HimachalFloods,Manali
+T0061,Urgent appeal from Manali: need water for nearly 40 affected people #HimachalFloods,Manali
+T0062,heavy rain has isolated villages near Bilaspur. Require medicine immediately #FloodRelief,Bilaspur
+T0063,"Roads blocked in Rampur, residents need oxygen cylinders ASAP #Emergency",Rampur
+T0064,"Medical camp in Rampur running out of water, patients waiting #HimachalFloods",Rampur
+T0065,"Children and elderly trapped near Kangra, requesting medical supplies urgently #SOS",Kangra
+T0066,"Medical camp in Hamirpur running out of doctor, patients waiting #HimachalFloods",Hamirpur
+T0067,Families displaced near Hamirpur require water immediately #SOS,Hamirpur
+T0068,Volunteers requested in Shimla. Need generator after road collapse #HimachalFloods,Shimla
+T0069,"Roads blocked in Sundernagar, residents need shelter ASAP #FloodRelief",Sundernagar
+T0070,Urgent appeal from Jogindernagar: need ambulance for nearly 242 affected people #FloodRelief,Jogindernagar
+T0071,Families displaced near Una require blankets immediately #SOS,Una
+T0072,flash flood has isolated villages near Kullu. Require rescue team immediately #disaster,Kullu
+T0073,Relief camp in Bilaspur reports shortage of shelter for 189 survivors #FloodRelief,Bilaspur
+T0074,Families displaced near Una require medicine immediately #Rescue,Una
+T0075,"Medical camp in Rampur running out of shelter, patients waiting #Rescue",Rampur
+T0076,Volunteers requested in Rampur. Need medicine after flash flood #HelpNeeded,Rampur
+T0077,"Medical camp in Sundernagar running out of fuel, patients waiting #Rescue",Sundernagar
+T0078,"Children and elderly trapped near Rampur, requesting generator urgently #Relief",Rampur
+T0079,Families displaced near Bilaspur require baby food immediately #HelpNeeded,Bilaspur
+T0080,Families displaced near Reckong Peo require medicine immediately #FloodRelief,Reckong Peo
+T0081,HELP need generator urgently for 32 people stuck near Hamirpur #HelpNeeded,Hamirpur
+T0082,Relief camp in Hamirpur reports shortage of transport for 232 survivors #Relief,Hamirpur
+T0083,"Medical camp in Bilaspur running out of rescue team, patients waiting #Relief",Bilaspur
+T0084,"Medical camp in Manali running out of medicine, patients waiting #FloodRelief",Manali
+T0085,"147 people stranded after storm near Chamba, immediate generator required #disaster",Chamba
+T0086,Relief camp in Rohru reports shortage of medical supplies for 246 survivors #HimachalFloods,Rohru
+T0087,"Children and elderly trapped near Reckong Peo, requesting blankets urgently #HelpNeeded",Reckong Peo
+T0088,"Children and elderly trapped near Kangra, requesting generator urgently #Rescue",Kangra
+T0089,"Medical camp in Hamirpur running out of ambulance, patients waiting #FloodRelief",Hamirpur
+T0090,"Roads blocked in Kangra, residents need shelter ASAP #FloodRelief",Kangra
+T0091,Volunteers requested in Hamirpur. Need blankets after cloudburst #Emergency,Hamirpur
+T0092,"Medical camp in Rampur running out of shelter, patients waiting #SOS",Rampur
+T0093,HELP need blankets urgently for 264 people stuck near Rampur #SOS,Rampur
+T0094,flash flood has isolated villages near Palampur. Require ambulance immediately #SOS,Palampur
+T0095,Families displaced near Baijnath require sanitation kits immediately #Relief,Baijnath
+T0096,Volunteers requested in Rampur. Need transport after flood #SOS,Rampur
+T0097,HELP need fuel urgently for 293 people stuck near Chamba #HelpNeeded,Chamba
+T0098,"Roads blocked in Nahan, residents need oxygen cylinders ASAP #FloodRelief",Nahan
+T0099,Urgent appeal from Rohru: need medical supplies for nearly 214 affected people #Rescue,Rohru
+T0100,Families displaced near Bilaspur require transport immediately #HimachalFloods,Bilaspur
+T0101,landslide has isolated villages near Rampur. Require ambulance immediately #Relief,Rampur
+T0102,HELP need shelter urgently for 40 people stuck near Kullu #FloodRelief,Kullu
+T0103,"Roads blocked in Hamirpur, residents need doctor ASAP #HelpNeeded",Hamirpur
+T0104,Families displaced near Keylong require medicine immediately #Emergency,Keylong
+T0105,"179 people stranded after landslide near Palampur, immediate medical supplies required #HelpNeeded",Palampur
+T0106,"Medical camp in Jogindernagar running out of water, patients waiting #SOS",Jogindernagar
+T0107,Relief camp in Shimla reports shortage of oxygen cylinders for 174 survivors #FloodRelief,Shimla
+T0108,Volunteers requested in Dharamshala. Need generator after flood #HimachalFloods,Dharamshala
+T0109,"Children and elderly trapped near Palampur, requesting food urgently #disaster",Palampur
+T0110,Volunteers requested in Dharamshala. Need blankets after bridge collapse #Relief,Dharamshala
+T0111,Volunteers requested in Chamba. Need rescue team after road collapse #Relief,Chamba
+T0112,Families displaced near Jogindernagar require ambulance immediately #Emergency,Jogindernagar
+T0113,HELP need doctor urgently for 192 people stuck near Rohru #SOS,Rohru
+T0114,"Medical camp in Keylong running out of fuel, patients waiting #HelpNeeded",Keylong
+T0115,Relief camp in Palampur reports shortage of generator for 163 survivors #HimachalFloods,Palampur
+T0116,"Medical camp in Kangra running out of baby food, patients waiting #Emergency",Kangra
+T0117,"Children and elderly trapped near Rampur, requesting transport urgently #Relief",Rampur
+T0118,"Medical camp in Mandi running out of food, patients waiting #Emergency",Mandi
+T0119,Urgent appeal from Solan: need medicine for nearly 291 affected people #Relief,Solan
+T0120,Families displaced near Rampur require rescue team immediately #HimachalFloods,Rampur
+T0121,Urgent appeal from Solan: need ambulance for nearly 118 affected people #FloodRelief,Solan
+T0122,"Children and elderly trapped near Dharamshala, requesting rescue team urgently #Emergency",Dharamshala
+T0123,Families displaced near Kangra require rescue team immediately #FloodRelief,Kangra
+T0124,cloudburst has isolated villages near Hamirpur. Require shelter immediately #Rescue,Hamirpur
+T0125,"Roads blocked in Manali, residents need ambulance ASAP #disaster",Manali
+T0126,"Children and elderly trapped near Keylong, requesting food urgently #Rescue",Keylong
+T0127,"Children and elderly trapped near Rohru, requesting shelter urgently #disaster",Rohru
+T0128,"271 people stranded after landslide near Dharamshala, immediate fuel required #SOS",Dharamshala
+T0129,Relief camp in Jogindernagar reports shortage of medicine for 96 survivors #HelpNeeded,Jogindernagar
+T0130,Relief camp in Solan reports shortage of food for 233 survivors #FloodRelief,Solan
+T0131,"Children and elderly trapped near Baijnath, requesting generator urgently #SOS",Baijnath
+T0132,Relief camp in Solan reports shortage of fuel for 50 survivors #Rescue,Solan
+T0133,"155 people stranded after heavy rain near Dharamshala, immediate generator required #Emergency",Dharamshala
+T0134,HELP need doctor urgently for 100 people stuck near Chamba #FloodRelief,Chamba
+T0135,"Medical camp in Rampur running out of transport, patients waiting #Rescue",Rampur
+T0136,"Medical camp in Solan running out of rescue team, patients waiting #Relief",Solan
+T0137,heavy rain has isolated villages near Kangra. Require generator immediately #SOS,Kangra
+T0138,"92 people stranded after cloudburst near Hamirpur, immediate medicine required #Rescue",Hamirpur
+T0139,"244 people stranded after road collapse near Kullu, immediate medical supplies required #Rescue",Kullu
+T0140,road collapse has isolated villages near Rohru. Require rescue team immediately #SOS,Rohru
+T0141,Volunteers requested in Sundernagar. Need transport after storm #FloodRelief,Sundernagar
+T0142,"Medical camp in Una running out of oxygen cylinders, patients waiting #disaster",Una
+T0143,"Roads blocked in Jogindernagar, residents need oxygen cylinders ASAP #Rescue",Jogindernagar
+T0144,Relief camp in Keylong reports shortage of baby food for 112 survivors #Rescue,Keylong
+T0145,Urgent appeal from Rampur: need medicine for nearly 260 affected people #FloodRelief,Rampur
+T0146,Urgent appeal from Rampur: need shelter for nearly 102 affected people #FloodRelief,Rampur
+T0147,storm has isolated villages near Rampur. Require rescue team immediately #Rescue,Rampur
+T0148,Urgent appeal from Kullu: need transport for nearly 149 affected people #HimachalFloods,Kullu
+T0149,"Children and elderly trapped near Dharamshala, requesting generator urgently #disaster",Dharamshala
+T0150,"Children and elderly trapped near Rampur, requesting water urgently #HimachalFloods",Rampur
+T0151,"Children and elderly trapped near Kullu, requesting doctor urgently #HelpNeeded",Kullu
+T0152,Families displaced near Keylong require food immediately #Emergency,Keylong
+T0153,"135 people stranded after flash flood near Sundernagar, immediate water required #FloodRelief",Sundernagar
+T0154,cloudburst has isolated villages near Rohru. Require food immediately #Relief,Rohru
+T0155,"Children and elderly trapped near Kangra, requesting blankets urgently #Relief",Kangra
+T0156,"Roads blocked in Sundernagar, residents need medical supplies ASAP #Emergency",Sundernagar
+T0157,Families displaced near Shimla require ambulance immediately #HimachalFloods,Shimla
+T0158,"Children and elderly trapped near Mandi, requesting ambulance urgently #Relief",Mandi
+T0159,Volunteers requested in Sundernagar. Need transport after bridge collapse #HimachalFloods,Sundernagar
+T0160,Relief camp in Rohru reports shortage of sanitation kits for 142 survivors #Emergency,Rohru
+T0161,"Children and elderly trapped near Nahan, requesting doctor urgently #disaster",Nahan
+T0162,"Roads blocked in Nahan, residents need blankets ASAP #Relief",Nahan
+T0163,"245 people stranded after bridge collapse near Reckong Peo, immediate oxygen cylinders required #FloodRelief",Reckong Peo
+T0164,Volunteers requested in Reckong Peo. Need sanitation kits after storm #disaster,Reckong Peo
+T0165,Relief camp in Manali reports shortage of food for 193 survivors #Rescue,Manali
+T0166,Volunteers requested in Nahan. Need medicine after landslide #HimachalFloods,Nahan
+T0167,"Medical camp in Una running out of medicine, patients waiting #disaster",Una
+T0168,"70 people stranded after landslide near Solan, immediate doctor required #SOS",Solan
+T0169,Urgent appeal from Rohru: need medical supplies for nearly 43 affected people #disaster,Rohru
+T0170,"Roads blocked in Kullu, residents need ambulance ASAP #HimachalFloods",Kullu
+T0171,"Roads blocked in Hamirpur, residents need baby food ASAP #HelpNeeded",Hamirpur
+T0172,Relief camp in Shimla reports shortage of oxygen cylinders for 274 survivors #Emergency,Shimla
+T0173,Families displaced near Manali require doctor immediately #Rescue,Manali
+T0174,"Roads blocked in Mandi, residents need sanitation kits ASAP #Rescue",Mandi
+T0175,Families displaced near Shimla require transport immediately #Rescue,Shimla
+T0176,"Children and elderly trapped near Rohru, requesting fuel urgently #Emergency",Rohru
+T0177,Families displaced near Dharamshala require doctor immediately #HimachalFloods,Dharamshala
+T0178,Relief camp in Mandi reports shortage of fuel for 24 survivors #Rescue,Mandi
+T0179,Relief camp in Kullu reports shortage of sanitation kits for 137 survivors #Rescue,Kullu
+T0180,"90 people stranded after heavy rain near Palampur, immediate doctor required #Rescue",Palampur
+T0181,"Roads blocked in Kullu, residents need ambulance ASAP #disaster",Kullu
+T0182,"Roads blocked in Shimla, residents need sanitation kits ASAP #HimachalFloods",Shimla
+T0183,Families displaced near Bilaspur require medical supplies immediately #Rescue,Bilaspur
+T0184,"Children and elderly trapped near Keylong, requesting generator urgently #HimachalFloods",Keylong
+T0185,"207 people stranded after heavy rain near Shimla, immediate medical supplies required #SOS",Shimla
+T0186,Urgent appeal from Nahan: need water for nearly 252 affected people #FloodRelief,Nahan
+T0187,"Medical camp in Kangra running out of oxygen cylinders, patients waiting #HimachalFloods",Kangra
+T0188,"Children and elderly trapped near Keylong, requesting water urgently #Emergency",Keylong
+T0189,HELP need medicine urgently for 91 people stuck near Solan #FloodRelief,Solan
+T0190,"Medical camp in Kullu running out of ambulance, patients waiting #FloodRelief",Kullu
+T0191,flash flood has isolated villages near Sundernagar. Require medical supplies immediately #Relief,Sundernagar
+T0192,"Children and elderly trapped near Rampur, requesting oxygen cylinders urgently #SOS",Rampur
+T0193,"Medical camp in Baijnath running out of blankets, patients waiting #disaster",Baijnath
+T0194,Urgent appeal from Rohru: need transport for nearly 70 affected people #HimachalFloods,Rohru
+T0195,Families displaced near Sundernagar require sanitation kits immediately #disaster,Sundernagar
+T0196,Relief camp in Bilaspur reports shortage of food for 128 survivors #FloodRelief,Bilaspur
+T0197,Relief camp in Mandi reports shortage of water for 84 survivors #Emergency,Mandi
+T0198,Urgent appeal from Bilaspur: need food for nearly 139 affected people #Emergency,Bilaspur
+T0199,"Roads blocked in Manali, residents need generator ASAP #Rescue",Manali
+T0200,"Roads blocked in Sundernagar, residents need ambulance ASAP #FloodRelief",Sundernagar
+T0201,"Roads blocked in Mandi, residents need shelter ASAP #HimachalFloods",Mandi
+T0202,"289 people stranded after cloudburst near Kangra, immediate water required #SOS",Kangra
+T0203,Relief camp in Shimla reports shortage of transport for 282 survivors #HimachalFloods,Shimla
+T0204,Families displaced near Dharamshala require transport immediately #disaster,Dharamshala
+T0205,Volunteers requested in Rohru. Need medicine after flood #disaster,Rohru
+T0206,"247 people stranded after landslide near Rampur, immediate medicine required #Relief",Rampur
+T0207,Families displaced near Shimla require shelter immediately #FloodRelief,Shimla
+T0208,Families displaced near Baijnath require medicine immediately #SOS,Baijnath
+T0209,flash flood has isolated villages near Rohru. Require baby food immediately #FloodRelief,Rohru
+T0210,Urgent appeal from Bilaspur: need blankets for nearly 231 affected people #Emergency,Bilaspur
+T0211,Volunteers requested in Rohru. Need blankets after flash flood #FloodRelief,Rohru
+T0212,"Children and elderly trapped near Una, requesting medicine urgently #HimachalFloods",Una
+T0213,"241 people stranded after landslide near Shimla, immediate food required #FloodRelief",Shimla
+T0214,"188 people stranded after cloudburst near Palampur, immediate generator required #disaster",Palampur
+T0215,Relief camp in Rampur reports shortage of shelter for 167 survivors #disaster,Rampur
+T0216,"Children and elderly trapped near Solan, requesting shelter urgently #Emergency",Solan
+T0217,"208 people stranded after landslide near Hamirpur, immediate fuel required #HimachalFloods",Hamirpur
+T0218,Relief camp in Kangra reports shortage of oxygen cylinders for 33 survivors #SOS,Kangra
+T0219,Urgent appeal from Kangra: need water for nearly 178 affected people #Rescue,Kangra
+T0220,"225 people stranded after cloudburst near Palampur, immediate water required #HelpNeeded",Palampur
+T0221,"Medical camp in Manali running out of rescue team, patients waiting #FloodRelief",Manali
+T0222,Urgent appeal from Nahan: need blankets for nearly 100 affected people #HimachalFloods,Nahan
+T0223,"Roads blocked in Solan, residents need rescue team ASAP #FloodRelief",Solan
+T0224,"Children and elderly trapped near Chamba, requesting generator urgently #FloodRelief",Chamba
+T0225,"Medical camp in Rampur running out of transport, patients waiting #SOS",Rampur
+T0226,Families displaced near Reckong Peo require food immediately #SOS,Reckong Peo
+T0227,Volunteers requested in Jogindernagar. Need transport after road collapse #disaster,Jogindernagar
+T0228,"Medical camp in Baijnath running out of water, patients waiting #Emergency",Baijnath
+T0229,"187 people stranded after road collapse near Manali, immediate generator required #Rescue",Manali
+T0230,Volunteers requested in Mandi. Need transport after flash flood #HelpNeeded,Mandi
+T0231,Volunteers requested in Sundernagar. Need rescue team after heavy rain #HimachalFloods,Sundernagar
+T0232,Urgent appeal from Kullu: need blankets for nearly 59 affected people #Relief,Kullu
+T0233,"168 people stranded after flash flood near Jogindernagar, immediate blankets required #SOS",Jogindernagar
+T0234,Urgent appeal from Nahan: need water for nearly 255 affected people #HelpNeeded,Nahan
+T0235,Relief camp in Shimla reports shortage of blankets for 243 survivors #Emergency,Shimla
+T0236,Urgent appeal from Nahan: need baby food for nearly 178 affected people #SOS,Nahan
+T0237,"281 people stranded after cloudburst near Hamirpur, immediate shelter required #FloodRelief",Hamirpur
+T0238,"Roads blocked in Reckong Peo, residents need baby food ASAP #HimachalFloods",Reckong Peo
+T0239,"Roads blocked in Hamirpur, residents need food ASAP #Rescue",Hamirpur
+T0240,"Children and elderly trapped near Baijnath, requesting medical supplies urgently #HelpNeeded",Baijnath
+T0241,"Roads blocked in Jogindernagar, residents need generator ASAP #HimachalFloods",Jogindernagar
+T0242,Families displaced near Rohru require food immediately #Relief,Rohru
+T0243,"Children and elderly trapped near Jogindernagar, requesting water urgently #FloodRelief",Jogindernagar
+T0244,"166 people stranded after flood near Rohru, immediate water required #HimachalFloods",Rohru
+T0245,"Children and elderly trapped near Shimla, requesting oxygen cylinders urgently #Relief",Shimla
+T0246,heavy rain has isolated villages near Jogindernagar. Require medicine immediately #HimachalFloods,Jogindernagar
+T0247,"195 people stranded after storm near Manali, immediate water required #FloodRelief",Manali
+T0248,"Children and elderly trapped near Reckong Peo, requesting medicine urgently #disaster",Reckong Peo
+T0249,Families displaced near Rohru require baby food immediately #HimachalFloods,Rohru
+T0250,"191 people stranded after bridge collapse near Nahan, immediate blankets required #disaster",Nahan
+T0251,Relief camp in Una reports shortage of food for 149 survivors #Rescue,Una
+T0252,Families displaced near Manali require shelter immediately #HelpNeeded,Manali
+T0253,Urgent appeal from Nahan: need medical supplies for nearly 212 affected people #Rescue,Nahan
+T0254,Urgent appeal from Manali: need medicine for nearly 280 affected people #SOS,Manali
+T0255,Urgent appeal from Mandi: need shelter for nearly 129 affected people #HelpNeeded,Mandi
+T0256,"99 people stranded after heavy rain near Keylong, immediate doctor required #HelpNeeded",Keylong
+T0257,Relief camp in Solan reports shortage of fuel for 192 survivors #disaster,Solan
+T0258,"Roads blocked in Manali, residents need oxygen cylinders ASAP #HelpNeeded",Manali
+T0259,Volunteers requested in Baijnath. Need generator after cloudburst #Relief,Baijnath
+T0260,"Children and elderly trapped near Palampur, requesting medicine urgently #Relief",Palampur
+T0261,"Medical camp in Hamirpur running out of baby food, patients waiting #Rescue",Hamirpur
+T0262,Volunteers requested in Palampur. Need medicine after storm #Relief,Palampur
+T0263,Relief camp in Reckong Peo reports shortage of baby food for 122 survivors #HelpNeeded,Reckong Peo
+T0264,Urgent appeal from Manali: need fuel for nearly 266 affected people #disaster,Manali
+T0265,"165 people stranded after landslide near Sundernagar, immediate sanitation kits required #FloodRelief",Sundernagar
+T0266,"243 people stranded after storm near Chamba, immediate ambulance required #HelpNeeded",Chamba
+T0267,Volunteers requested in Hamirpur. Need fuel after storm #HimachalFloods,Hamirpur
+T0268,"217 people stranded after bridge collapse near Kullu, immediate blankets required #Emergency",Kullu
+T0269,Urgent appeal from Palampur: need doctor for nearly 70 affected people #HimachalFloods,Palampur
+T0270,"Roads blocked in Manali, residents need medical supplies ASAP #Rescue",Manali
+T0271,Families displaced near Keylong require transport immediately #FloodRelief,Keylong
+T0272,Families displaced near Bilaspur require fuel immediately #SOS,Bilaspur
+T0273,Volunteers requested in Hamirpur. Need ambulance after landslide #disaster,Hamirpur
+T0274,Relief camp in Baijnath reports shortage of transport for 275 survivors #FloodRelief,Baijnath
+T0275,Volunteers requested in Sundernagar. Need water after heavy rain #HelpNeeded,Sundernagar
+T0276,"Roads blocked in Mandi, residents need oxygen cylinders ASAP #Emergency",Mandi
+T0277,bridge collapse has isolated villages near Shimla. Require baby food immediately #FloodRelief,Shimla
+T0278,HELP need generator urgently for 260 people stuck near Reckong Peo #SOS,Reckong Peo
+T0279,"202 people stranded after road collapse near Nahan, immediate shelter required #disaster",Nahan
+T0280,HELP need doctor urgently for 88 people stuck near Palampur #HimachalFloods,Palampur
+T0281,"Children and elderly trapped near Palampur, requesting baby food urgently #HelpNeeded",Palampur
+T0282,HELP need generator urgently for 254 people stuck near Chamba #FloodRelief,Chamba
+T0283,Urgent appeal from Solan: need doctor for nearly 41 affected people #Emergency,Solan
+T0284,HELP need baby food urgently for 149 people stuck near Solan #Relief,Solan
+T0285,Families displaced near Bilaspur require ambulance immediately #disaster,Bilaspur
+T0286,"Children and elderly trapped near Dharamshala, requesting generator urgently #SOS",Dharamshala
+T0287,Urgent appeal from Nahan: need shelter for nearly 274 affected people #Relief,Nahan
+T0288,Volunteers requested in Reckong Peo. Need ambulance after landslide #SOS,Reckong Peo
+T0289,"184 people stranded after cloudburst near Baijnath, immediate fuel required #Rescue",Baijnath
+T0290,Relief camp in Shimla reports shortage of shelter for 248 survivors #Rescue,Shimla
+T0291,HELP need medical supplies urgently for 248 people stuck near Rampur #HimachalFloods,Rampur
+T0292,"49 people stranded after flash flood near Palampur, immediate oxygen cylinders required #Rescue",Palampur
+T0293,Relief camp in Nahan reports shortage of shelter for 93 survivors #disaster,Nahan
+T0294,Urgent appeal from Rohru: need water for nearly 140 affected people #FloodRelief,Rohru
+T0295,Urgent appeal from Palampur: need blankets for nearly 250 affected people #HelpNeeded,Palampur
+T0296,Urgent appeal from Palampur: need transport for nearly 291 affected people #HelpNeeded,Palampur
+T0297,HELP need shelter urgently for 78 people stuck near Nahan #Emergency,Nahan
+T0298,Families displaced near Chamba require transport immediately #FloodRelief,Chamba
+T0299,"122 people stranded after road collapse near Rohru, immediate doctor required #Relief",Rohru
+T0300,"Children and elderly trapped near Manali, requesting fuel urgently #Relief",Manali
+T0301,bridge collapse has isolated villages near Shimla. Require generator immediately #HimachalFloods,Shimla
+T0302,Urgent appeal from Sundernagar: need ambulance for nearly 109 affected people #HelpNeeded,Sundernagar
+T0303,"Medical camp in Reckong Peo running out of doctor, patients waiting #Emergency",Reckong Peo
+T0304,bridge collapse has isolated villages near Keylong. Require water immediately #HimachalFloods,Keylong
+T0305,Volunteers requested in Manali. Need oxygen cylinders after landslide #FloodRelief,Manali
+T0306,"Roads blocked in Keylong, residents need baby food ASAP #SOS",Keylong
+T0307,landslide has isolated villages near Una. Require medicine immediately #Relief,Una
+T0308,cloudburst has isolated villages near Palampur. Require medical supplies immediately #HelpNeeded,Palampur
+T0309,"Roads blocked in Kullu, residents need fuel ASAP #HelpNeeded",Kullu
+T0310,Families displaced near Chamba require shelter immediately #HimachalFloods,Chamba
+T0311,Families displaced near Shimla require ambulance immediately #Rescue,Shimla
+T0312,"Roads blocked in Baijnath, residents need baby food ASAP #HelpNeeded",Baijnath
+T0313,"34 people stranded after bridge collapse near Baijnath, immediate rescue team required #disaster",Baijnath
+T0314,Relief camp in Kullu reports shortage of medicine for 233 survivors #Emergency,Kullu
+T0315,"Medical camp in Mandi running out of transport, patients waiting #Rescue",Mandi
+T0316,"Roads blocked in Nahan, residents need ambulance ASAP #FloodRelief",Nahan
+T0317,Urgent appeal from Rohru: need blankets for nearly 124 affected people #Relief,Rohru
+T0318,Volunteers requested in Baijnath. Need medical supplies after bridge collapse #HimachalFloods,Baijnath
+T0319,"Medical camp in Manali running out of generator, patients waiting #FloodRelief",Manali
+T0320,"Roads blocked in Rohru, residents need food ASAP #Relief",Rohru
+T0321,"Medical camp in Dharamshala running out of water, patients waiting #SOS",Dharamshala
+T0322,"Roads blocked in Chamba, residents need fuel ASAP #HimachalFloods",Chamba
+T0323,"Children and elderly trapped near Keylong, requesting baby food urgently #Relief",Keylong
+T0324,"Medical camp in Mandi running out of food, patients waiting #Relief",Mandi
+T0325,"Children and elderly trapped near Jogindernagar, requesting shelter urgently #disaster",Jogindernagar
+T0326,HELP need sanitation kits urgently for 294 people stuck near Baijnath #Rescue,Baijnath
+T0327,Volunteers requested in Dharamshala. Need blankets after cloudburst #Rescue,Dharamshala
+T0328,Urgent appeal from Palampur: need water for nearly 119 affected people #disaster,Palampur
+T0329,"Children and elderly trapped near Sundernagar, requesting ambulance urgently #SOS",Sundernagar
+T0330,Volunteers requested in Sundernagar. Need ambulance after landslide #HelpNeeded,Sundernagar
+T0331,"Medical camp in Palampur running out of generator, patients waiting #HimachalFloods",Palampur
+T0332,HELP need baby food urgently for 43 people stuck near Baijnath #disaster,Baijnath
+T0333,"Children and elderly trapped near Manali, requesting rescue team urgently #Relief",Manali
+T0334,"Roads blocked in Manali, residents need oxygen cylinders ASAP #HimachalFloods",Manali
+T0335,road collapse has isolated villages near Nahan. Require oxygen cylinders immediately #HimachalFloods,Nahan
+T0336,Urgent appeal from Sundernagar: need transport for nearly 28 affected people #Relief,Sundernagar
+T0337,HELP need medicine urgently for 177 people stuck near Una #SOS,Una
+T0338,Relief camp in Baijnath reports shortage of transport for 46 survivors #Emergency,Baijnath
+T0339,HELP need medical supplies urgently for 144 people stuck near Keylong #HelpNeeded,Keylong
+T0340,"Children and elderly trapped near Jogindernagar, requesting rescue team urgently #Emergency",Jogindernagar
+T0341,Volunteers requested in Una. Need blankets after cloudburst #SOS,Una
+T0342,storm has isolated villages near Reckong Peo. Require generator immediately #disaster,Reckong Peo
+T0343,Volunteers requested in Bilaspur. Need baby food after bridge collapse #Relief,Bilaspur
+T0344,Urgent appeal from Una: need medical supplies for nearly 299 affected people #HimachalFloods,Una
+T0345,Families displaced near Kangra require oxygen cylinders immediately #Emergency,Kangra
+T0346,"Medical camp in Sundernagar running out of ambulance, patients waiting #Rescue",Sundernagar
+T0347,Families displaced near Keylong require shelter immediately #HimachalFloods,Keylong
+T0348,"Roads blocked in Dharamshala, residents need oxygen cylinders ASAP #SOS",Dharamshala
+T0349,"Children and elderly trapped near Solan, requesting water urgently #FloodRelief",Solan
+T0350,storm has isolated villages near Kangra. Require rescue team immediately #Emergency,Kangra
+T0351,Relief camp in Kangra reports shortage of sanitation kits for 75 survivors #HelpNeeded,Kangra
+T0352,"Medical camp in Jogindernagar running out of doctor, patients waiting #disaster",Jogindernagar
+T0353,"Children and elderly trapped near Hamirpur, requesting water urgently #SOS",Hamirpur
+T0354,Volunteers requested in Dharamshala. Need medicine after cloudburst #disaster,Dharamshala
+T0355,Families displaced near Keylong require transport immediately #Rescue,Keylong
+T0356,HELP need sanitation kits urgently for 293 people stuck near Kullu #Emergency,Kullu
+T0357,"Children and elderly trapped near Chamba, requesting blankets urgently #disaster",Chamba
+T0358,Families displaced near Chamba require sanitation kits immediately #disaster,Chamba
+T0359,"Children and elderly trapped near Jogindernagar, requesting oxygen cylinders urgently #HimachalFloods",Jogindernagar
+T0360,"Children and elderly trapped near Sundernagar, requesting baby food urgently #HelpNeeded",Sundernagar
+T0361,"Children and elderly trapped near Kangra, requesting doctor urgently #HimachalFloods",Kangra
+T0362,Families displaced near Kangra require rescue team immediately #disaster,Kangra
+T0363,Volunteers requested in Jogindernagar. Need medicine after heavy rain #HelpNeeded,Jogindernagar
+T0364,"Roads blocked in Reckong Peo, residents need shelter ASAP #SOS",Reckong Peo
+T0365,Families displaced near Manali require transport immediately #Emergency,Manali
+T0366,Families displaced near Nahan require doctor immediately #Rescue,Nahan
+T0367,"Medical camp in Jogindernagar running out of rescue team, patients waiting #Rescue",Jogindernagar
+T0368,"Roads blocked in Kullu, residents need medicine ASAP #Relief",Kullu
+T0369,Urgent appeal from Nahan: need medicine for nearly 171 affected people #FloodRelief,Nahan
+T0370,"Roads blocked in Baijnath, residents need doctor ASAP #HelpNeeded",Baijnath
+T0371,bridge collapse has isolated villages near Rohru. Require rescue team immediately #SOS,Rohru
+T0372,"Children and elderly trapped near Bilaspur, requesting generator urgently #FloodRelief",Bilaspur
+T0373,HELP need rescue team urgently for 77 people stuck near Reckong Peo #FloodRelief,Reckong Peo
+T0374,Urgent appeal from Sundernagar: need sanitation kits for nearly 104 affected people #HelpNeeded,Sundernagar
+T0375,"270 people stranded after landslide near Reckong Peo, immediate transport required #Emergency",Reckong Peo
+T0376,flood has isolated villages near Reckong Peo. Require transport immediately #Relief,Reckong Peo
+T0377,HELP need transport urgently for 177 people stuck near Rampur #Relief,Rampur
+T0378,HELP need ambulance urgently for 57 people stuck near Nahan #Emergency,Nahan
+T0379,"Children and elderly trapped near Rampur, requesting shelter urgently #disaster",Rampur
+T0380,Volunteers requested in Kullu. Need ambulance after flash flood #HelpNeeded,Kullu
+T0381,Volunteers requested in Palampur. Need sanitation kits after flash flood #Relief,Palampur
+T0382,"Roads blocked in Shimla, residents need medicine ASAP #HimachalFloods",Shimla
+T0383,HELP need blankets urgently for 21 people stuck near Sundernagar #Emergency,Sundernagar
+T0384,"Medical camp in Solan running out of transport, patients waiting #SOS",Solan
+T0385,"116 people stranded after cloudburst near Rohru, immediate shelter required #Rescue",Rohru
+T0386,"Medical camp in Kullu running out of generator, patients waiting #disaster",Kullu
+T0387,"Medical camp in Shimla running out of food, patients waiting #Relief",Shimla
+T0388,"Medical camp in Kullu running out of blankets, patients waiting #Emergency",Kullu
+T0389,Relief camp in Kullu reports shortage of medical supplies for 183 survivors #Emergency,Kullu
+T0390,"Roads blocked in Baijnath, residents need generator ASAP #Emergency",Baijnath
+T0391,HELP need doctor urgently for 160 people stuck near Reckong Peo #Rescue,Reckong Peo
+T0392,HELP need oxygen cylinders urgently for 273 people stuck near Sundernagar #SOS,Sundernagar
+T0393,Volunteers requested in Palampur. Need medicine after flash flood #HimachalFloods,Palampur
+T0394,"Children and elderly trapped near Manali, requesting ambulance urgently #HelpNeeded",Manali
+T0395,"Children and elderly trapped near Hamirpur, requesting fuel urgently #Rescue",Hamirpur
+T0396,"Roads blocked in Kullu, residents need baby food ASAP #SOS",Kullu
+T0397,"189 people stranded after road collapse near Nahan, immediate doctor required #Emergency",Nahan
+T0398,"Medical camp in Rohru running out of fuel, patients waiting #FloodRelief",Rohru
+T0399,"Medical camp in Kullu running out of ambulance, patients waiting #disaster",Kullu
+T0400,Urgent appeal from Jogindernagar: need rescue team for nearly 126 affected people #Relief,Jogindernagar
+T0401,"117 people stranded after flood near Solan, immediate sanitation kits required #Emergency",Solan
+T0402,"Medical camp in Keylong running out of sanitation kits, patients waiting #Emergency",Keylong
+T0403,road collapse has isolated villages near Sundernagar. Require shelter immediately #SOS,Sundernagar
+T0404,"Children and elderly trapped near Palampur, requesting ambulance urgently #HimachalFloods",Palampur
+T0405,Urgent appeal from Rohru: need food for nearly 124 affected people #HimachalFloods,Rohru
+T0406,HELP need blankets urgently for 94 people stuck near Una #Emergency,Una
+T0407,"Medical camp in Kangra running out of baby food, patients waiting #Rescue",Kangra
+T0408,flash flood has isolated villages near Una. Require doctor immediately #Emergency,Una
+T0409,"Roads blocked in Una, residents need ambulance ASAP #Relief",Una
+T0410,cloudburst has isolated villages near Palampur. Require medical supplies immediately #Relief,Palampur
+T0411,HELP need baby food urgently for 44 people stuck near Kullu #FloodRelief,Kullu
+T0412,HELP need medical supplies urgently for 97 people stuck near Rampur #FloodRelief,Rampur
+T0413,Relief camp in Bilaspur reports shortage of baby food for 50 survivors #HimachalFloods,Bilaspur
+T0414,HELP need sanitation kits urgently for 28 people stuck near Baijnath #Relief,Baijnath
+T0415,flash flood has isolated villages near Sundernagar. Require baby food immediately #disaster,Sundernagar
+T0416,Volunteers requested in Kangra. Need baby food after road collapse #disaster,Kangra
+T0417,"Medical camp in Chamba running out of food, patients waiting #HelpNeeded",Chamba
+T0418,Volunteers requested in Baijnath. Need baby food after road collapse #HimachalFloods,Baijnath
+T0419,"Medical camp in Shimla running out of shelter, patients waiting #Relief",Shimla
+T0420,Volunteers requested in Solan. Need medicine after landslide #disaster,Solan
+T0421,"Roads blocked in Nahan, residents need blankets ASAP #disaster",Nahan
+T0422,flash flood has isolated villages near Shimla. Require transport immediately #HimachalFloods,Shimla
+T0423,HELP need doctor urgently for 158 people stuck near Kullu #Relief,Kullu
+T0424,Urgent appeal from Shimla: need medicine for nearly 111 affected people #disaster,Shimla
+T0425,Families displaced near Mandi require doctor immediately #SOS,Mandi
+T0426,Urgent appeal from Chamba: need oxygen cylinders for nearly 296 affected people #SOS,Chamba
+T0427,Urgent appeal from Nahan: need generator for nearly 276 affected people #FloodRelief,Nahan
+T0428,Urgent appeal from Kullu: need food for nearly 58 affected people #Emergency,Kullu
+T0429,Families displaced near Baijnath require generator immediately #HimachalFloods,Baijnath
+T0430,Volunteers requested in Rohru. Need transport after heavy rain #HimachalFloods,Rohru
+T0431,"Medical camp in Chamba running out of medicine, patients waiting #FloodRelief",Chamba
+T0432,"Roads blocked in Shimla, residents need food ASAP #HelpNeeded",Shimla
+T0433,HELP need shelter urgently for 66 people stuck near Nahan #FloodRelief,Nahan
+T0434,"Roads blocked in Solan, residents need transport ASAP #Rescue",Solan
+T0435,Volunteers requested in Shimla. Need medical supplies after flash flood #Relief,Shimla
+T0436,Relief camp in Dharamshala reports shortage of water for 67 survivors #HimachalFloods,Dharamshala
+T0437,Families displaced near Baijnath require generator immediately #SOS,Baijnath
+T0438,"Roads blocked in Rampur, residents need blankets ASAP #Emergency",Rampur
+T0439,Families displaced near Nahan require medical supplies immediately #Rescue,Nahan
+T0440,Families displaced near Keylong require medical supplies immediately #HelpNeeded,Keylong
+T0441,Families displaced near Rampur require ambulance immediately #FloodRelief,Rampur
+T0442,"254 people stranded after storm near Hamirpur, immediate rescue team required #Emergency",Hamirpur
+T0443,Relief camp in Manali reports shortage of ambulance for 190 survivors #SOS,Manali
+T0444,Volunteers requested in Nahan. Need generator after bridge collapse #Relief,Nahan
+T0445,"Children and elderly trapped near Baijnath, requesting medical supplies urgently #HimachalFloods",Baijnath
+T0446,"Children and elderly trapped near Una, requesting medical supplies urgently #HimachalFloods",Una
+T0447,Families displaced near Jogindernagar require generator immediately #HimachalFloods,Jogindernagar
+T0448,"Roads blocked in Nahan, residents need shelter ASAP #Emergency",Nahan
+T0449,Families displaced near Sundernagar require water immediately #Emergency,Sundernagar
+T0450,Families displaced near Shimla require fuel immediately #Relief,Shimla
+T0451,"213 people stranded after cloudburst near Hamirpur, immediate ambulance required #SOS",Hamirpur
+T0452,storm has isolated villages near Rohru. Require oxygen cylinders immediately #SOS,Rohru
+T0453,Relief camp in Rampur reports shortage of baby food for 294 survivors #HimachalFloods,Rampur
+T0454,Relief camp in Shimla reports shortage of food for 105 survivors #HimachalFloods,Shimla
+T0455,"240 people stranded after flash flood near Kullu, immediate oxygen cylinders required #HimachalFloods",Kullu
+T0456,road collapse has isolated villages near Mandi. Require food immediately #Emergency,Mandi
+T0457,Volunteers requested in Sundernagar. Need oxygen cylinders after heavy rain #Relief,Sundernagar
+T0458,"Children and elderly trapped near Rohru, requesting generator urgently #HimachalFloods",Rohru
+T0459,"Roads blocked in Dharamshala, residents need ambulance ASAP #FloodRelief",Dharamshala
+T0460,bridge collapse has isolated villages near Palampur. Require ambulance immediately #Relief,Palampur
+T0461,"Children and elderly trapped near Keylong, requesting shelter urgently #FloodRelief",Keylong
+T0462,HELP need food urgently for 78 people stuck near Una #disaster,Una
+T0463,landslide has isolated villages near Una. Require medicine immediately #HelpNeeded,Una
+T0464,"Children and elderly trapped near Chamba, requesting baby food urgently #HimachalFloods",Chamba
+T0465,Volunteers requested in Hamirpur. Need generator after flash flood #HelpNeeded,Hamirpur
+T0466,Volunteers requested in Nahan. Need water after heavy rain #Relief,Nahan
+T0467,"162 people stranded after heavy rain near Mandi, immediate rescue team required #Emergency",Mandi
+T0468,"Medical camp in Jogindernagar running out of food, patients waiting #HimachalFloods",Jogindernagar
+T0469,Urgent appeal from Rohru: need food for nearly 290 affected people #Relief,Rohru
+T0470,Urgent appeal from Baijnath: need blankets for nearly 198 affected people #FloodRelief,Baijnath
+T0471,"Roads blocked in Rohru, residents need oxygen cylinders ASAP #Rescue",Rohru
+T0472,"Roads blocked in Una, residents need food ASAP #Rescue",Una
+T0473,Relief camp in Palampur reports shortage of rescue team for 234 survivors #SOS,Palampur
+T0474,"Children and elderly trapped near Manali, requesting oxygen cylinders urgently #SOS",Manali
+T0475,Families displaced near Sundernagar require rescue team immediately #HelpNeeded,Sundernagar
+T0476,Urgent appeal from Manali: need medical supplies for nearly 47 affected people #Relief,Manali
+T0477,cloudburst has isolated villages near Mandi. Require transport immediately #Emergency,Mandi
+T0478,Volunteers requested in Reckong Peo. Need medicine after storm #SOS,Reckong Peo
+T0479,"Medical camp in Rohru running out of transport, patients waiting #FloodRelief",Rohru
+T0480,Families displaced near Solan require water immediately #Emergency,Solan
+T0481,"281 people stranded after storm near Chamba, immediate generator required #Relief",Chamba
+T0482,HELP need food urgently for 297 people stuck near Jogindernagar #HimachalFloods,Jogindernagar
+T0483,"Medical camp in Rohru running out of baby food, patients waiting #SOS",Rohru
+T0484,Urgent appeal from Solan: need fuel for nearly 154 affected people #Relief,Solan
+T0485,Relief camp in Shimla reports shortage of transport for 127 survivors #Emergency,Shimla
+T0486,"Medical camp in Palampur running out of fuel, patients waiting #HelpNeeded",Palampur
+T0487,Families displaced near Bilaspur require generator immediately #HimachalFloods,Bilaspur
+T0488,Families displaced near Baijnath require baby food immediately #HimachalFloods,Baijnath
+T0489,HELP need ambulance urgently for 230 people stuck near Jogindernagar #HelpNeeded,Jogindernagar
+T0490,"Roads blocked in Kangra, residents need fuel ASAP #HelpNeeded",Kangra
+T0491,"Roads blocked in Una, residents need fuel ASAP #SOS",Una
+T0492,"Children and elderly trapped near Jogindernagar, requesting medicine urgently #SOS",Jogindernagar
+T0493,Families displaced near Shimla require medicine immediately #SOS,Shimla
+T0494,"21 people stranded after storm near Palampur, immediate transport required #HimachalFloods",Palampur
+T0495,Volunteers requested in Rohru. Need medicine after bridge collapse #FloodRelief,Rohru
+T0496,Urgent appeal from Bilaspur: need blankets for nearly 157 affected people #Relief,Bilaspur
+T0497,HELP need shelter urgently for 195 people stuck near Solan #Relief,Solan
+T0498,"Roads blocked in Kullu, residents need food ASAP #disaster",Kullu
+T0499,"Roads blocked in Rohru, residents need transport ASAP #SOS",Rohru
+T0500,Families displaced near Solan require medical supplies immediately #FloodRelief,Solan
+T0501,Families displaced near Shimla require shelter immediately #disaster,Shimla
+T0502,"Medical camp in Hamirpur running out of blankets, patients waiting #FloodRelief",Hamirpur
+T0503,"Children and elderly trapped near Keylong, requesting food urgently #Emergency",Keylong
+T0504,"Roads blocked in Mandi, residents need water ASAP #FloodRelief",Mandi
+T0505,"65 people stranded after heavy rain near Keylong, immediate food required #SOS",Keylong
+T0506,Volunteers requested in Dharamshala. Need shelter after bridge collapse #Rescue,Dharamshala
+T0507,Relief camp in Manali reports shortage of medicine for 291 survivors #FloodRelief,Manali
+T0508,"Medical camp in Mandi running out of oxygen cylinders, patients waiting #Relief",Mandi
+T0509,"131 people stranded after flash flood near Manali, immediate sanitation kits required #Relief",Manali
+T0510,Volunteers requested in Dharamshala. Need medical supplies after landslide #SOS,Dharamshala
+T0511,"161 people stranded after cloudburst near Una, immediate generator required #Emergency",Una
+T0512,"Medical camp in Hamirpur running out of baby food, patients waiting #disaster",Hamirpur
+T0513,HELP need oxygen cylinders urgently for 171 people stuck near Reckong Peo #SOS,Reckong Peo
+T0514,"Children and elderly trapped near Hamirpur, requesting transport urgently #FloodRelief",Hamirpur
+T0515,"Roads blocked in Baijnath, residents need food ASAP #HimachalFloods",Baijnath
+T0516,"Roads blocked in Nahan, residents need fuel ASAP #HimachalFloods",Nahan
+T0517,HELP need generator urgently for 54 people stuck near Keylong #disaster,Keylong
+T0518,flood has isolated villages near Kangra. Require doctor immediately #disaster,Kangra
+T0519,"225 people stranded after flash flood near Solan, immediate medicine required #SOS",Solan
+T0520,Families displaced near Sundernagar require baby food immediately #Rescue,Sundernagar
+T0521,Urgent appeal from Shimla: need baby food for nearly 294 affected people #HelpNeeded,Shimla
+T0522,"Medical camp in Nahan running out of oxygen cylinders, patients waiting #Rescue",Nahan
+T0523,"Children and elderly trapped near Kullu, requesting doctor urgently #SOS",Kullu
+T0524,"109 people stranded after flood near Baijnath, immediate oxygen cylinders required #Rescue",Baijnath
+T0525,"Children and elderly trapped near Mandi, requesting rescue team urgently #disaster",Mandi
+T0526,"Roads blocked in Palampur, residents need baby food ASAP #HelpNeeded",Palampur
+T0527,Volunteers requested in Kangra. Need rescue team after landslide #disaster,Kangra
+T0528,"Children and elderly trapped near Kangra, requesting baby food urgently #Rescue",Kangra
+T0529,Relief camp in Rohru reports shortage of baby food for 275 survivors #disaster,Rohru
+T0530,Relief camp in Chamba reports shortage of shelter for 72 survivors #Rescue,Chamba
+T0531,"Medical camp in Dharamshala running out of doctor, patients waiting #disaster",Dharamshala
+T0532,"Roads blocked in Kullu, residents need transport ASAP #SOS",Kullu
+T0533,"Medical camp in Kullu running out of baby food, patients waiting #Emergency",Kullu
+T0534,Relief camp in Rampur reports shortage of sanitation kits for 59 survivors #Rescue,Rampur
+T0535,flood has isolated villages near Palampur. Require food immediately #HelpNeeded,Palampur
+T0536,Families displaced near Kullu require blankets immediately #Relief,Kullu
+T0537,"Medical camp in Una running out of food, patients waiting #disaster",Una
+T0538,Urgent appeal from Solan: need oxygen cylinders for nearly 257 affected people #Emergency,Solan
+T0539,HELP need transport urgently for 97 people stuck near Jogindernagar #Emergency,Jogindernagar
+T0540,Urgent appeal from Rampur: need water for nearly 24 affected people #HimachalFloods,Rampur
+T0541,"Medical camp in Mandi running out of generator, patients waiting #Rescue",Mandi
+T0542,"Roads blocked in Reckong Peo, residents need doctor ASAP #Relief",Reckong Peo
+T0543,Volunteers requested in Kangra. Need food after flood #Emergency,Kangra
+T0544,"Roads blocked in Palampur, residents need transport ASAP #FloodRelief",Palampur
+T0545,"Medical camp in Nahan running out of food, patients waiting #SOS",Nahan
+T0546,Urgent appeal from Solan: need ambulance for nearly 187 affected people #SOS,Solan
+T0547,"Roads blocked in Rohru, residents need ambulance ASAP #FloodRelief",Rohru
+T0548,"Children and elderly trapped near Jogindernagar, requesting food urgently #FloodRelief",Jogindernagar
+T0549,Urgent appeal from Rohru: need shelter for nearly 294 affected people #FloodRelief,Rohru
+T0550,"155 people stranded after road collapse near Bilaspur, immediate transport required #Relief",Bilaspur
+T0551,Urgent appeal from Shimla: need medical supplies for nearly 130 affected people #disaster,Shimla
+T0552,heavy rain has isolated villages near Manali. Require food immediately #HimachalFloods,Manali
+T0553,HELP need medicine urgently for 109 people stuck near Kullu #Rescue,Kullu
+T0554,"Children and elderly trapped near Nahan, requesting fuel urgently #Emergency",Nahan
+T0555,HELP need generator urgently for 26 people stuck near Dharamshala #FloodRelief,Dharamshala
+T0556,"210 people stranded after heavy rain near Hamirpur, immediate medical supplies required #SOS",Hamirpur
+T0557,"31 people stranded after road collapse near Jogindernagar, immediate oxygen cylinders required #FloodRelief",Jogindernagar
+T0558,Urgent appeal from Bilaspur: need sanitation kits for nearly 67 affected people #HelpNeeded,Bilaspur
+T0559,Relief camp in Dharamshala reports shortage of water for 106 survivors #disaster,Dharamshala
+T0560,Volunteers requested in Rampur. Need fuel after flash flood #Relief,Rampur
+T0561,Families displaced near Rampur require medical supplies immediately #Emergency,Rampur
+T0562,Families displaced near Kangra require transport immediately #disaster,Kangra
+T0563,Families displaced near Keylong require blankets immediately #disaster,Keylong
+T0564,"Medical camp in Nahan running out of medical supplies, patients waiting #Emergency",Nahan
+T0565,"Children and elderly trapped near Sundernagar, requesting generator urgently #SOS",Sundernagar
+T0566,Urgent appeal from Sundernagar: need generator for nearly 277 affected people #HimachalFloods,Sundernagar
+T0567,Relief camp in Nahan reports shortage of ambulance for 183 survivors #disaster,Nahan
+T0568,road collapse has isolated villages near Hamirpur. Require water immediately #disaster,Hamirpur
+T0569,"Medical camp in Palampur running out of generator, patients waiting #HelpNeeded",Palampur
+T0570,Urgent appeal from Hamirpur: need ambulance for nearly 218 affected people #Emergency,Hamirpur
+T0571,Relief camp in Chamba reports shortage of medical supplies for 203 survivors #HimachalFloods,Chamba
+T0572,"Children and elderly trapped near Mandi, requesting rescue team urgently #HelpNeeded",Mandi
+T0573,"39 people stranded after cloudburst near Sundernagar, immediate ambulance required #Relief",Sundernagar
+T0574,"Children and elderly trapped near Kullu, requesting doctor urgently #disaster",Kullu
+T0575,"Roads blocked in Mandi, residents need shelter ASAP #HelpNeeded",Mandi
+T0576,"92 people stranded after flood near Una, immediate water required #HelpNeeded",Una
+T0577,Volunteers requested in Reckong Peo. Need fuel after bridge collapse #FloodRelief,Reckong Peo
+T0578,"Roads blocked in Jogindernagar, residents need food ASAP #Rescue",Jogindernagar
+T0579,"Roads blocked in Chamba, residents need rescue team ASAP #Relief",Chamba
+T0580,Volunteers requested in Sundernagar. Need rescue team after bridge collapse #Emergency,Sundernagar
+T0581,HELP need rescue team urgently for 110 people stuck near Solan #HelpNeeded,Solan
+T0582,Relief camp in Jogindernagar reports shortage of blankets for 182 survivors #HelpNeeded,Jogindernagar
+T0583,Urgent appeal from Hamirpur: need medicine for nearly 92 affected people #Relief,Hamirpur
+T0584,"105 people stranded after bridge collapse near Shimla, immediate doctor required #HimachalFloods",Shimla
+T0585,"Medical camp in Una running out of transport, patients waiting #Rescue",Una
+T0586,HELP need shelter urgently for 20 people stuck near Shimla #FloodRelief,Shimla
+T0587,"Children and elderly trapped near Nahan, requesting transport urgently #HelpNeeded",Nahan
+T0588,Relief camp in Nahan reports shortage of shelter for 265 survivors #FloodRelief,Nahan
+T0589,Families displaced near Hamirpur require medical supplies immediately #FloodRelief,Hamirpur
+T0590,Urgent appeal from Mandi: need shelter for nearly 57 affected people #FloodRelief,Mandi
+T0591,flash flood has isolated villages near Chamba. Require sanitation kits immediately #HelpNeeded,Chamba
+T0592,"Roads blocked in Shimla, residents need shelter ASAP #disaster",Shimla
+T0593,"47 people stranded after flash flood near Baijnath, immediate sanitation kits required #HelpNeeded",Baijnath
+T0594,Families displaced near Una require doctor immediately #SOS,Una
+T0595,Volunteers requested in Solan. Need ambulance after heavy rain #FloodRelief,Solan
+T0596,Urgent appeal from Jogindernagar: need baby food for nearly 47 affected people #HelpNeeded,Jogindernagar
+T0597,"Medical camp in Mandi running out of blankets, patients waiting #Rescue",Mandi
+T0598,"169 people stranded after heavy rain near Dharamshala, immediate water required #HelpNeeded",Dharamshala
+T0599,"Children and elderly trapped near Keylong, requesting fuel urgently #Rescue",Keylong
+T0600,Volunteers requested in Keylong. Need sanitation kits after road collapse #FloodRelief,Keylong
+T0601,"Children and elderly trapped near Chamba, requesting shelter urgently #HimachalFloods",Chamba
+T0602,"Medical camp in Kullu running out of ambulance, patients waiting #Relief",Kullu
+T0603,"69 people stranded after flood near Kangra, immediate oxygen cylinders required #HelpNeeded",Kangra
+T0604,Volunteers requested in Palampur. Need generator after flash flood #Emergency,Palampur
+T0605,Families displaced near Reckong Peo require blankets immediately #Emergency,Reckong Peo
+T0606,"Children and elderly trapped near Shimla, requesting blankets urgently #HelpNeeded",Shimla
+T0607,HELP need medical supplies urgently for 84 people stuck near Chamba #Emergency,Chamba
+T0608,Relief camp in Rampur reports shortage of food for 95 survivors #Emergency,Rampur
+T0609,landslide has isolated villages near Kangra. Require shelter immediately #FloodRelief,Kangra
+T0610,"Children and elderly trapped near Nahan, requesting baby food urgently #Rescue",Nahan
+T0611,"Roads blocked in Mandi, residents need generator ASAP #FloodRelief",Mandi
+T0612,Families displaced near Manali require oxygen cylinders immediately #FloodRelief,Manali
+T0613,Volunteers requested in Sundernagar. Need sanitation kits after bridge collapse #SOS,Sundernagar
+T0614,Families displaced near Keylong require oxygen cylinders immediately #disaster,Keylong
+T0615,Urgent appeal from Nahan: need medical supplies for nearly 222 affected people #disaster,Nahan
+T0616,HELP need water urgently for 210 people stuck near Hamirpur #Rescue,Hamirpur
+T0617,"Children and elderly trapped near Una, requesting fuel urgently #Rescue",Una
+T0618,"Children and elderly trapped near Dharamshala, requesting fuel urgently #HelpNeeded",Dharamshala
+T0619,"Children and elderly trapped near Una, requesting ambulance urgently #FloodRelief",Una
+T0620,Urgent appeal from Bilaspur: need sanitation kits for nearly 284 affected people #Relief,Bilaspur
+T0621,cloudburst has isolated villages near Kullu. Require baby food immediately #FloodRelief,Kullu
+T0622,"Medical camp in Nahan running out of medical supplies, patients waiting #HelpNeeded",Nahan
+T0623,Urgent appeal from Kullu: need doctor for nearly 45 affected people #Relief,Kullu
+T0624,Volunteers requested in Bilaspur. Need ambulance after bridge collapse #Relief,Bilaspur
+T0625,"Children and elderly trapped near Dharamshala, requesting medicine urgently #Emergency",Dharamshala
+T0626,Urgent appeal from Baijnath: need transport for nearly 199 affected people #Relief,Baijnath
+T0627,HELP need fuel urgently for 165 people stuck near Chamba #FloodRelief,Chamba
+T0628,"Medical camp in Nahan running out of water, patients waiting #Emergency",Nahan
+T0629,"Children and elderly trapped near Bilaspur, requesting ambulance urgently #disaster",Bilaspur
+T0630,Families displaced near Manali require medicine immediately #disaster,Manali
+T0631,Volunteers requested in Baijnath. Need generator after road collapse #Rescue,Baijnath
+T0632,Families displaced near Palampur require transport immediately #Emergency,Palampur
+T0633,flash flood has isolated villages near Reckong Peo. Require fuel immediately #FloodRelief,Reckong Peo
+T0634,"Children and elderly trapped near Palampur, requesting baby food urgently #Rescue",Palampur
+T0635,Families displaced near Shimla require shelter immediately #HimachalFloods,Shimla
+T0636,Relief camp in Solan reports shortage of doctor for 49 survivors #Emergency,Solan
+T0637,"Children and elderly trapped near Nahan, requesting medicine urgently #HelpNeeded",Nahan
+T0638,HELP need ambulance urgently for 218 people stuck near Solan #SOS,Solan
+T0639,heavy rain has isolated villages near Jogindernagar. Require rescue team immediately #HimachalFloods,Jogindernagar
+T0640,bridge collapse has isolated villages near Keylong. Require sanitation kits immediately #Rescue,Keylong
+T0641,Families displaced near Chamba require ambulance immediately #Relief,Chamba
+T0642,"Medical camp in Sundernagar running out of generator, patients waiting #HimachalFloods",Sundernagar
+T0643,Urgent appeal from Palampur: need doctor for nearly 189 affected people #SOS,Palampur
+T0644,"Children and elderly trapped near Kangra, requesting oxygen cylinders urgently #Relief",Kangra
+T0645,landslide has isolated villages near Kullu. Require fuel immediately #Relief,Kullu
+T0646,HELP need fuel urgently for 231 people stuck near Dharamshala #Rescue,Dharamshala
+T0647,Relief camp in Manali reports shortage of medical supplies for 229 survivors #HimachalFloods,Manali
+T0648,"Children and elderly trapped near Rohru, requesting medical supplies urgently #HelpNeeded",Rohru
+T0649,HELP need medicine urgently for 49 people stuck near Una #HimachalFloods,Una
+T0650,"Children and elderly trapped near Rohru, requesting ambulance urgently #HelpNeeded",Rohru
+T0651,Volunteers requested in Shimla. Need medical supplies after flash flood #SOS,Shimla
+T0652,"Medical camp in Keylong running out of blankets, patients waiting #disaster",Keylong
+T0653,HELP need water urgently for 29 people stuck near Palampur #Emergency,Palampur
+T0654,"86 people stranded after bridge collapse near Hamirpur, immediate doctor required #Rescue",Hamirpur
+T0655,HELP need baby food urgently for 53 people stuck near Nahan #HelpNeeded,Nahan
+T0656,"Roads blocked in Solan, residents need ambulance ASAP #HimachalFloods",Solan
+T0657,"Roads blocked in Una, residents need sanitation kits ASAP #HimachalFloods",Una
+T0658,"Medical camp in Nahan running out of water, patients waiting #Emergency",Nahan
+T0659,HELP need oxygen cylinders urgently for 207 people stuck near Mandi #FloodRelief,Mandi
+T0660,"44 people stranded after road collapse near Nahan, immediate sanitation kits required #disaster",Nahan
+T0661,Volunteers requested in Mandi. Need water after landslide #SOS,Mandi
+T0662,"Medical camp in Dharamshala running out of baby food, patients waiting #Relief",Dharamshala
+T0663,Families displaced near Mandi require ambulance immediately #FloodRelief,Mandi
+T0664,cloudburst has isolated villages near Baijnath. Require oxygen cylinders immediately #SOS,Baijnath
+T0665,"Children and elderly trapped near Baijnath, requesting food urgently #FloodRelief",Baijnath
+T0666,"Medical camp in Bilaspur running out of oxygen cylinders, patients waiting #Rescue",Bilaspur
+T0667,HELP need rescue team urgently for 102 people stuck near Palampur #Rescue,Palampur
+T0668,"Medical camp in Sundernagar running out of transport, patients waiting #Relief",Sundernagar
+T0669,"Roads blocked in Mandi, residents need water ASAP #FloodRelief",Mandi
+T0670,"Medical camp in Shimla running out of generator, patients waiting #FloodRelief",Shimla
+T0671,"45 people stranded after road collapse near Rohru, immediate ambulance required #Relief",Rohru
+T0672,Urgent appeal from Chamba: need fuel for nearly 204 affected people #Rescue,Chamba
+T0673,HELP need rescue team urgently for 43 people stuck near Rampur #FloodRelief,Rampur
+T0674,"Children and elderly trapped near Manali, requesting medicine urgently #HimachalFloods",Manali
+T0675,"Roads blocked in Baijnath, residents need ambulance ASAP #HimachalFloods",Baijnath
+T0676,Volunteers requested in Dharamshala. Need blankets after flash flood #Relief,Dharamshala
+T0677,"Roads blocked in Keylong, residents need generator ASAP #HelpNeeded",Keylong
+T0678,Relief camp in Kullu reports shortage of fuel for 233 survivors #FloodRelief,Kullu
+T0679,Urgent appeal from Keylong: need generator for nearly 214 affected people #HelpNeeded,Keylong
+T0680,"269 people stranded after cloudburst near Baijnath, immediate water required #Relief",Baijnath
+T0681,Urgent appeal from Rampur: need transport for nearly 153 affected people #FloodRelief,Rampur
+T0682,heavy rain has isolated villages near Mandi. Require rescue team immediately #HimachalFloods,Mandi
+T0683,Urgent appeal from Baijnath: need food for nearly 266 affected people #Emergency,Baijnath
+T0684,flood has isolated villages near Nahan. Require medical supplies immediately #disaster,Nahan
+T0685,"Children and elderly trapped near Keylong, requesting fuel urgently #HelpNeeded",Keylong
+T0686,bridge collapse has isolated villages near Una. Require doctor immediately #Rescue,Una
+T0687,"140 people stranded after flash flood near Hamirpur, immediate baby food required #SOS",Hamirpur
+T0688,"Children and elderly trapped near Rohru, requesting transport urgently #FloodRelief",Rohru
+T0689,Volunteers requested in Una. Need food after storm #disaster,Una
+T0690,flood has isolated villages near Rampur. Require water immediately #FloodRelief,Rampur
+T0691,HELP need doctor urgently for 206 people stuck near Sundernagar #HimachalFloods,Sundernagar
+T0692,Urgent appeal from Hamirpur: need fuel for nearly 262 affected people #HimachalFloods,Hamirpur
+T0693,Urgent appeal from Rohru: need food for nearly 21 affected people #Emergency,Rohru
+T0694,HELP need fuel urgently for 74 people stuck near Palampur #HimachalFloods,Palampur
+T0695,Families displaced near Chamba require transport immediately #SOS,Chamba
+T0696,"Medical camp in Baijnath running out of doctor, patients waiting #FloodRelief",Baijnath
+T0697,Volunteers requested in Rohru. Need fuel after heavy rain #HimachalFloods,Rohru
+T0698,Relief camp in Kullu reports shortage of sanitation kits for 254 survivors #Relief,Kullu
+T0699,HELP need medical supplies urgently for 291 people stuck near Reckong Peo #disaster,Reckong Peo
+T0700,"Roads blocked in Sundernagar, residents need sanitation kits ASAP #Relief",Sundernagar
+T0701,Relief camp in Jogindernagar reports shortage of medical supplies for 218 survivors #FloodRelief,Jogindernagar
+T0702,Relief camp in Baijnath reports shortage of sanitation kits for 234 survivors #SOS,Baijnath
+T0703,"Children and elderly trapped near Hamirpur, requesting ambulance urgently #HimachalFloods",Hamirpur
+T0704,Urgent appeal from Manali: need medical supplies for nearly 300 affected people #Rescue,Manali
+T0705,Relief camp in Sundernagar reports shortage of medicine for 127 survivors #Emergency,Sundernagar
+T0706,bridge collapse has isolated villages near Solan. Require medicine immediately #HelpNeeded,Solan
+T0707,bridge collapse has isolated villages near Sundernagar. Require rescue team immediately #FloodRelief,Sundernagar
+T0708,HELP need oxygen cylinders urgently for 236 people stuck near Keylong #Rescue,Keylong
+T0709,HELP need food urgently for 94 people stuck near Reckong Peo #SOS,Reckong Peo
+T0710,Families displaced near Kullu require doctor immediately #HelpNeeded,Kullu
+T0711,flood has isolated villages near Manali. Require fuel immediately #Rescue,Manali
+T0712,storm has isolated villages near Kullu. Require shelter immediately #FloodRelief,Kullu
+T0713,Volunteers requested in Nahan. Need doctor after road collapse #disaster,Nahan
+T0714,Families displaced near Rampur require generator immediately #disaster,Rampur
+T0715,Relief camp in Bilaspur reports shortage of oxygen cylinders for 208 survivors #Emergency,Bilaspur
+T0716,"Children and elderly trapped near Sundernagar, requesting rescue team urgently #Emergency",Sundernagar
+T0717,landslide has isolated villages near Chamba. Require medicine immediately #HelpNeeded,Chamba
+T0718,flood has isolated villages near Dharamshala. Require blankets immediately #SOS,Dharamshala
+T0719,Urgent appeal from Kangra: need medical supplies for nearly 22 affected people #Rescue,Kangra
+T0720,Urgent appeal from Rohru: need rescue team for nearly 98 affected people #disaster,Rohru
+T0721,"203 people stranded after road collapse near Baijnath, immediate water required #Relief",Baijnath
+T0722,"286 people stranded after heavy rain near Una, immediate baby food required #HelpNeeded",Una
+T0723,Urgent appeal from Reckong Peo: need medical supplies for nearly 67 affected people #SOS,Reckong Peo
+T0724,Urgent appeal from Hamirpur: need sanitation kits for nearly 189 affected people #HimachalFloods,Hamirpur
+T0725,Urgent appeal from Solan: need doctor for nearly 78 affected people #disaster,Solan
+T0726,Volunteers requested in Rohru. Need doctor after heavy rain #disaster,Rohru
+T0727,road collapse has isolated villages near Dharamshala. Require blankets immediately #Rescue,Dharamshala
+T0728,Families displaced near Palampur require baby food immediately #Relief,Palampur
+T0729,landslide has isolated villages near Bilaspur. Require shelter immediately #FloodRelief,Bilaspur
+T0730,Volunteers requested in Sundernagar. Need water after landslide #Emergency,Sundernagar
+T0731,HELP need doctor urgently for 98 people stuck near Dharamshala #FloodRelief,Dharamshala
+T0732,"64 people stranded after bridge collapse near Rohru, immediate rescue team required #disaster",Rohru
+T0733,Families displaced near Kullu require medical supplies immediately #FloodRelief,Kullu
+T0734,Urgent appeal from Rampur: need blankets for nearly 241 affected people #SOS,Rampur
+T0735,Relief camp in Mandi reports shortage of blankets for 52 survivors #disaster,Mandi
+T0736,"277 people stranded after landslide near Kullu, immediate rescue team required #HimachalFloods",Kullu
+T0737,"Children and elderly trapped near Solan, requesting generator urgently #FloodRelief",Solan
+T0738,flood has isolated villages near Nahan. Require blankets immediately #Relief,Nahan
+T0739,Families displaced near Hamirpur require medical supplies immediately #Rescue,Hamirpur
+T0740,HELP need water urgently for 41 people stuck near Palampur #FloodRelief,Palampur
+T0741,"Medical camp in Jogindernagar running out of oxygen cylinders, patients waiting #FloodRelief",Jogindernagar
+T0742,"Roads blocked in Palampur, residents need doctor ASAP #HelpNeeded",Palampur
+T0743,"Roads blocked in Hamirpur, residents need oxygen cylinders ASAP #Emergency",Hamirpur
+T0744,Families displaced near Jogindernagar require fuel immediately #Relief,Jogindernagar
+T0745,Urgent appeal from Shimla: need ambulance for nearly 269 affected people #Emergency,Shimla
+T0746,Relief camp in Palampur reports shortage of medical supplies for 165 survivors #FloodRelief,Palampur
+T0747,"Children and elderly trapped near Shimla, requesting sanitation kits urgently #HimachalFloods",Shimla
+T0748,Urgent appeal from Una: need oxygen cylinders for nearly 206 affected people #HelpNeeded,Una
+T0749,"Medical camp in Rampur running out of medical supplies, patients waiting #HimachalFloods",Rampur
+T0750,"Children and elderly trapped near Rampur, requesting ambulance urgently #HelpNeeded",Rampur
+T0751,bridge collapse has isolated villages near Rohru. Require transport immediately #Rescue,Rohru
+T0752,landslide has isolated villages near Dharamshala. Require medical supplies immediately #Rescue,Dharamshala
+T0753,landslide has isolated villages near Bilaspur. Require ambulance immediately #FloodRelief,Bilaspur
+T0754,flash flood has isolated villages near Mandi. Require fuel immediately #Emergency,Mandi
+T0755,Volunteers requested in Kangra. Need baby food after storm #HelpNeeded,Kangra
+T0756,road collapse has isolated villages near Hamirpur. Require sanitation kits immediately #HelpNeeded,Hamirpur
+T0757,HELP need food urgently for 277 people stuck near Reckong Peo #HimachalFloods,Reckong Peo
+T0758,"Roads blocked in Hamirpur, residents need fuel ASAP #HelpNeeded",Hamirpur
+T0759,HELP need oxygen cylinders urgently for 203 people stuck near Chamba #Relief,Chamba
+T0760,Families displaced near Hamirpur require generator immediately #Emergency,Hamirpur
+T0761,Urgent appeal from Palampur: need doctor for nearly 285 affected people #Emergency,Palampur
+T0762,Urgent appeal from Nahan: need transport for nearly 40 affected people #disaster,Nahan
+T0763,Relief camp in Dharamshala reports shortage of rescue team for 298 survivors #Rescue,Dharamshala
+T0764,flash flood has isolated villages near Chamba. Require blankets immediately #HimachalFloods,Chamba
+T0765,Urgent appeal from Kangra: need blankets for nearly 200 affected people #SOS,Kangra
+T0766,"Roads blocked in Keylong, residents need generator ASAP #disaster",Keylong
+T0767,Families displaced near Rohru require medical supplies immediately #FloodRelief,Rohru
+T0768,Relief camp in Bilaspur reports shortage of medical supplies for 205 survivors #HelpNeeded,Bilaspur
+T0769,"189 people stranded after heavy rain near Dharamshala, immediate medicine required #SOS",Dharamshala
+T0770,Relief camp in Keylong reports shortage of medicine for 127 survivors #Relief,Keylong
+T0771,HELP need medicine urgently for 144 people stuck near Chamba #disaster,Chamba
+T0772,HELP need oxygen cylinders urgently for 282 people stuck near Manali #HelpNeeded,Manali
+T0773,"Roads blocked in Jogindernagar, residents need medical supplies ASAP #HelpNeeded",Jogindernagar
+T0774,"Medical camp in Reckong Peo running out of blankets, patients waiting #Rescue",Reckong Peo
+T0775,"Medical camp in Rohru running out of oxygen cylinders, patients waiting #Relief",Rohru
+T0776,Families displaced near Rampur require oxygen cylinders immediately #HelpNeeded,Rampur
+T0777,"Medical camp in Chamba running out of rescue team, patients waiting #Relief",Chamba
+T0778,"Medical camp in Nahan running out of blankets, patients waiting #FloodRelief",Nahan
+T0779,"Roads blocked in Reckong Peo, residents need fuel ASAP #HelpNeeded",Reckong Peo
+T0780,"Children and elderly trapped near Keylong, requesting sanitation kits urgently #FloodRelief",Keylong
+T0781,Volunteers requested in Manali. Need sanitation kits after flood #SOS,Manali
+T0782,"Children and elderly trapped near Palampur, requesting fuel urgently #SOS",Palampur
+T0783,Families displaced near Nahan require shelter immediately #SOS,Nahan
+T0784,Relief camp in Keylong reports shortage of generator for 165 survivors #FloodRelief,Keylong
+T0785,HELP need blankets urgently for 22 people stuck near Sundernagar #Emergency,Sundernagar
+T0786,"Medical camp in Jogindernagar running out of baby food, patients waiting #disaster",Jogindernagar
+T0787,Volunteers requested in Una. Need blankets after bridge collapse #FloodRelief,Una
+T0788,Relief camp in Jogindernagar reports shortage of ambulance for 207 survivors #SOS,Jogindernagar
+T0789,flash flood has isolated villages near Kangra. Require medicine immediately #Emergency,Kangra
+T0790,Families displaced near Sundernagar require transport immediately #HimachalFloods,Sundernagar
+T0791,"90 people stranded after bridge collapse near Solan, immediate oxygen cylinders required #SOS",Solan
+T0792,cloudburst has isolated villages near Hamirpur. Require transport immediately #FloodRelief,Hamirpur
+T0793,Volunteers requested in Nahan. Need generator after bridge collapse #disaster,Nahan
+T0794,Relief camp in Mandi reports shortage of generator for 261 survivors #HelpNeeded,Mandi
+T0795,Urgent appeal from Rampur: need food for nearly 133 affected people #Rescue,Rampur
+T0796,Relief camp in Shimla reports shortage of oxygen cylinders for 225 survivors #SOS,Shimla
+T0797,"Children and elderly trapped near Reckong Peo, requesting ambulance urgently #HelpNeeded",Reckong Peo
+T0798,Relief camp in Mandi reports shortage of doctor for 37 survivors #Emergency,Mandi
+T0799,Urgent appeal from Reckong Peo: need baby food for nearly 38 affected people #HelpNeeded,Reckong Peo
+T0800,Families displaced near Hamirpur require medicine immediately #HelpNeeded,Hamirpur
+T0801,flash flood has isolated villages near Nahan. Require shelter immediately #SOS,Nahan
+T0802,landslide has isolated villages near Mandi. Require rescue team immediately #FloodRelief,Mandi
+T0803,Relief camp in Jogindernagar reports shortage of shelter for 135 survivors #Rescue,Jogindernagar
+T0804,"Roads blocked in Bilaspur, residents need transport ASAP #disaster",Bilaspur
+T0805,Families displaced near Rampur require baby food immediately #FloodRelief,Rampur
+T0806,Volunteers requested in Una. Need food after road collapse #Rescue,Una
+T0807,"Children and elderly trapped near Jogindernagar, requesting transport urgently #HimachalFloods",Jogindernagar
+T0808,Families displaced near Jogindernagar require fuel immediately #Relief,Jogindernagar
+T0809,Volunteers requested in Shimla. Need blankets after heavy rain #Emergency,Shimla
+T0810,Families displaced near Palampur require baby food immediately #Rescue,Palampur
+T0811,"Children and elderly trapped near Shimla, requesting blankets urgently #FloodRelief",Shimla
+T0812,"Medical camp in Una running out of shelter, patients waiting #Rescue",Una
+T0813,Families displaced near Keylong require rescue team immediately #Emergency,Keylong
+T0814,"Roads blocked in Bilaspur, residents need doctor ASAP #Emergency",Bilaspur
+T0815,landslide has isolated villages near Dharamshala. Require food immediately #Relief,Dharamshala
+T0816,"Children and elderly trapped near Kullu, requesting fuel urgently #HimachalFloods",Kullu
+T0817,road collapse has isolated villages near Jogindernagar. Require fuel immediately #Relief,Jogindernagar
+T0818,heavy rain has isolated villages near Kangra. Require blankets immediately #HelpNeeded,Kangra
+T0819,"Roads blocked in Rampur, residents need transport ASAP #HimachalFloods",Rampur
+T0820,HELP need food urgently for 24 people stuck near Rohru #HimachalFloods,Rohru
+T0821,Relief camp in Bilaspur reports shortage of blankets for 205 survivors #HimachalFloods,Bilaspur
+T0822,"Children and elderly trapped near Kangra, requesting medical supplies urgently #Emergency",Kangra
+T0823,Volunteers requested in Baijnath. Need shelter after bridge collapse #HelpNeeded,Baijnath
+T0824,Families displaced near Bilaspur require blankets immediately #HimachalFloods,Bilaspur
+T0825,Families displaced near Rohru require medical supplies immediately #Emergency,Rohru
+T0826,"Roads blocked in Hamirpur, residents need baby food ASAP #SOS",Hamirpur
+T0827,"Children and elderly trapped near Manali, requesting transport urgently #HelpNeeded",Manali
+T0828,Families displaced near Manali require sanitation kits immediately #Relief,Manali
+T0829,"Roads blocked in Sundernagar, residents need fuel ASAP #SOS",Sundernagar
+T0830,"Children and elderly trapped near Kullu, requesting doctor urgently #Relief",Kullu
+T0831,Urgent appeal from Una: need ambulance for nearly 151 affected people #HimachalFloods,Una
+T0832,Relief camp in Mandi reports shortage of blankets for 121 survivors #HimachalFloods,Mandi
+T0833,Urgent appeal from Jogindernagar: need medicine for nearly 201 affected people #Rescue,Jogindernagar
+T0834,Relief camp in Reckong Peo reports shortage of transport for 215 survivors #FloodRelief,Reckong Peo
+T0835,Volunteers requested in Solan. Need transport after cloudburst #HelpNeeded,Solan
+T0836,"Roads blocked in Baijnath, residents need oxygen cylinders ASAP #FloodRelief",Baijnath
+T0837,Families displaced near Una require doctor immediately #HimachalFloods,Una
+T0838,Urgent appeal from Baijnath: need medicine for nearly 247 affected people #Rescue,Baijnath
+T0839,"Roads blocked in Jogindernagar, residents need baby food ASAP #SOS",Jogindernagar
+T0840,"Medical camp in Mandi running out of medical supplies, patients waiting #Rescue",Mandi
+T0841,"Children and elderly trapped near Chamba, requesting blankets urgently #FloodRelief",Chamba
+T0842,"288 people stranded after flood near Sundernagar, immediate water required #SOS",Sundernagar
+T0843,Families displaced near Dharamshala require ambulance immediately #FloodRelief,Dharamshala
+T0844,"Roads blocked in Hamirpur, residents need doctor ASAP #Relief",Hamirpur
+T0845,Urgent appeal from Reckong Peo: need fuel for nearly 37 affected people #disaster,Reckong Peo
+T0846,Families displaced near Una require fuel immediately #Relief,Una
+T0847,Relief camp in Sundernagar reports shortage of transport for 253 survivors #HelpNeeded,Sundernagar
+T0848,road collapse has isolated villages near Rampur. Require baby food immediately #HimachalFloods,Rampur
+T0849,Urgent appeal from Hamirpur: need generator for nearly 177 affected people #Relief,Hamirpur
+T0850,HELP need ambulance urgently for 25 people stuck near Rampur #Rescue,Rampur
+T0851,"Children and elderly trapped near Reckong Peo, requesting fuel urgently #HimachalFloods",Reckong Peo
+T0852,HELP need water urgently for 173 people stuck near Sundernagar #Relief,Sundernagar
+T0853,road collapse has isolated villages near Rampur. Require generator immediately #Emergency,Rampur
+T0854,"Medical camp in Palampur running out of doctor, patients waiting #SOS",Palampur
+T0855,Families displaced near Chamba require rescue team immediately #SOS,Chamba
+T0856,heavy rain has isolated villages near Shimla. Require blankets immediately #Rescue,Shimla
+T0857,"Roads blocked in Kangra, residents need blankets ASAP #FloodRelief",Kangra
+T0858,Relief camp in Solan reports shortage of food for 159 survivors #Relief,Solan
+T0859,HELP need doctor urgently for 97 people stuck near Keylong #disaster,Keylong
+T0860,Families displaced near Sundernagar require water immediately #FloodRelief,Sundernagar
+T0861,"139 people stranded after storm near Manali, immediate rescue team required #disaster",Manali
+T0862,Volunteers requested in Manali. Need water after storm #Emergency,Manali
+T0863,HELP need generator urgently for 257 people stuck near Solan #HimachalFloods,Solan
+T0864,Volunteers requested in Una. Need food after cloudburst #disaster,Una
+T0865,Families displaced near Shimla require baby food immediately #HelpNeeded,Shimla
+T0866,Volunteers requested in Nahan. Need fuel after flood #FloodRelief,Nahan
+T0867,"255 people stranded after flood near Rohru, immediate doctor required #Emergency",Rohru
+T0868,Families displaced near Reckong Peo require medicine immediately #Relief,Reckong Peo
+T0869,"Children and elderly trapped near Una, requesting medical supplies urgently #FloodRelief",Una
+T0870,"131 people stranded after bridge collapse near Solan, immediate doctor required #disaster",Solan
+T0871,"Roads blocked in Hamirpur, residents need medicine ASAP #HimachalFloods",Hamirpur
+T0872,HELP need oxygen cylinders urgently for 144 people stuck near Kangra #SOS,Kangra
+T0873,"210 people stranded after storm near Kullu, immediate oxygen cylinders required #HelpNeeded",Kullu
+T0874,HELP need medical supplies urgently for 193 people stuck near Hamirpur #FloodRelief,Hamirpur
+T0875,"Children and elderly trapped near Kullu, requesting shelter urgently #FloodRelief",Kullu
+T0876,HELP need shelter urgently for 118 people stuck near Hamirpur #Relief,Hamirpur
+T0877,"Children and elderly trapped near Nahan, requesting shelter urgently #Rescue",Nahan
+T0878,Relief camp in Rohru reports shortage of baby food for 117 survivors #Relief,Rohru
+T0879,Families displaced near Chamba require baby food immediately #HimachalFloods,Chamba
+T0880,"Roads blocked in Baijnath, residents need sanitation kits ASAP #FloodRelief",Baijnath
+T0881,HELP need ambulance urgently for 252 people stuck near Rohru #HimachalFloods,Rohru
+T0882,Relief camp in Reckong Peo reports shortage of blankets for 206 survivors #disaster,Reckong Peo
+T0883,landslide has isolated villages near Hamirpur. Require shelter immediately #SOS,Hamirpur
+T0884,Volunteers requested in Keylong. Need generator after cloudburst #Rescue,Keylong
+T0885,"Roads blocked in Una, residents need food ASAP #FloodRelief",Una
+T0886,"Children and elderly trapped near Chamba, requesting fuel urgently #Emergency",Chamba
+T0887,flood has isolated villages near Bilaspur. Require food immediately #SOS,Bilaspur
+T0888,"Medical camp in Baijnath running out of rescue team, patients waiting #disaster",Baijnath
+T0889,"Children and elderly trapped near Baijnath, requesting rescue team urgently #disaster",Baijnath
+T0890,Urgent appeal from Shimla: need transport for nearly 232 affected people #HimachalFloods,Shimla
+T0891,Families displaced near Kullu require fuel immediately #disaster,Kullu
+T0892,landslide has isolated villages near Shimla. Require doctor immediately #FloodRelief,Shimla
+T0893,heavy rain has isolated villages near Nahan. Require doctor immediately #Emergency,Nahan
+T0894,Volunteers requested in Sundernagar. Need blankets after landslide #HimachalFloods,Sundernagar
+T0895,Urgent appeal from Dharamshala: need medical supplies for nearly 278 affected people #SOS,Dharamshala
+T0896,storm has isolated villages near Chamba. Require baby food immediately #HimachalFloods,Chamba
+T0897,Urgent appeal from Una: need fuel for nearly 240 affected people #SOS,Una
+T0898,Urgent appeal from Baijnath: need doctor for nearly 150 affected people #SOS,Baijnath
+T0899,Families displaced near Rohru require transport immediately #disaster,Rohru
+T0900,Families displaced near Baijnath require water immediately #Rescue,Baijnath
+T0901,bridge collapse has isolated villages near Hamirpur. Require doctor immediately #disaster,Hamirpur
+T0902,"Children and elderly trapped near Reckong Peo, requesting baby food urgently #FloodRelief",Reckong Peo
+T0903,Relief camp in Palampur reports shortage of medical supplies for 207 survivors #Rescue,Palampur
+T0904,Relief camp in Hamirpur reports shortage of doctor for 67 survivors #Rescue,Hamirpur
+T0905,"Children and elderly trapped near Nahan, requesting oxygen cylinders urgently #FloodRelief",Nahan
+T0906,Relief camp in Chamba reports shortage of transport for 39 survivors #Rescue,Chamba
+T0907,Volunteers requested in Nahan. Need food after flood #HimachalFloods,Nahan
+T0908,Volunteers requested in Rampur. Need sanitation kits after landslide #Emergency,Rampur
+T0909,Relief camp in Kullu reports shortage of ambulance for 296 survivors #HimachalFloods,Kullu
+T0910,Volunteers requested in Manali. Need shelter after heavy rain #HelpNeeded,Manali
+T0911,Families displaced near Rohru require generator immediately #Emergency,Rohru
+T0912,"Children and elderly trapped near Nahan, requesting medical supplies urgently #HimachalFloods",Nahan
+T0913,"154 people stranded after flood near Jogindernagar, immediate rescue team required #SOS",Jogindernagar
+T0914,"Children and elderly trapped near Nahan, requesting baby food urgently #HelpNeeded",Nahan
+T0915,storm has isolated villages near Sundernagar. Require doctor immediately #SOS,Sundernagar
+T0916,Families displaced near Baijnath require rescue team immediately #Emergency,Baijnath
+T0917,Volunteers requested in Rampur. Need shelter after landslide #FloodRelief,Rampur
+T0918,Relief camp in Palampur reports shortage of shelter for 196 survivors #HimachalFloods,Palampur
+T0919,Relief camp in Mandi reports shortage of generator for 199 survivors #HelpNeeded,Mandi
+T0920,"Medical camp in Rohru running out of oxygen cylinders, patients waiting #Relief",Rohru
+T0921,"63 people stranded after bridge collapse near Bilaspur, immediate medicine required #HelpNeeded",Bilaspur
+T0922,Urgent appeal from Kullu: need doctor for nearly 27 affected people #Rescue,Kullu
+T0923,Urgent appeal from Dharamshala: need ambulance for nearly 31 affected people #Relief,Dharamshala
+T0924,heavy rain has isolated villages near Bilaspur. Require rescue team immediately #Emergency,Bilaspur
+T0925,Volunteers requested in Kangra. Need baby food after storm #HelpNeeded,Kangra
+T0926,HELP need sanitation kits urgently for 107 people stuck near Jogindernagar #Rescue,Jogindernagar
+T0927,HELP need doctor urgently for 258 people stuck near Solan #disaster,Solan
+T0928,HELP need blankets urgently for 75 people stuck near Shimla #HimachalFloods,Shimla
+T0929,flash flood has isolated villages near Solan. Require fuel immediately #Emergency,Solan
+T0930,"292 people stranded after bridge collapse near Dharamshala, immediate sanitation kits required #Relief",Dharamshala
+T0931,"Medical camp in Chamba running out of doctor, patients waiting #disaster",Chamba
+T0932,"Roads blocked in Reckong Peo, residents need ambulance ASAP #Relief",Reckong Peo
+T0933,"Medical camp in Mandi running out of shelter, patients waiting #HimachalFloods",Mandi
+T0934,HELP need ambulance urgently for 218 people stuck near Reckong Peo #Rescue,Reckong Peo
+T0935,Volunteers requested in Sundernagar. Need ambulance after heavy rain #HelpNeeded,Sundernagar
+T0936,"Medical camp in Manali running out of food, patients waiting #Emergency",Manali
+T0937,"Children and elderly trapped near Jogindernagar, requesting medical supplies urgently #Rescue",Jogindernagar
+T0938,"Medical camp in Sundernagar running out of medical supplies, patients waiting #HelpNeeded",Sundernagar
+T0939,Relief camp in Manali reports shortage of ambulance for 94 survivors #SOS,Manali
+T0940,Urgent appeal from Chamba: need shelter for nearly 114 affected people #FloodRelief,Chamba
+T0941,Volunteers requested in Manali. Need rescue team after flood #HimachalFloods,Manali
+T0942,"116 people stranded after road collapse near Solan, immediate transport required #HelpNeeded",Solan
+T0943,Relief camp in Manali reports shortage of medical supplies for 138 survivors #Rescue,Manali
+T0944,"Children and elderly trapped near Hamirpur, requesting doctor urgently #HimachalFloods",Hamirpur
+T0945,Volunteers requested in Manali. Need baby food after storm #HimachalFloods,Manali
+T0946,"Medical camp in Keylong running out of transport, patients waiting #HelpNeeded",Keylong
+T0947,"Medical camp in Kullu running out of blankets, patients waiting #Rescue",Kullu
+T0948,"Children and elderly trapped near Bilaspur, requesting generator urgently #FloodRelief",Bilaspur
+T0949,Volunteers requested in Baijnath. Need transport after bridge collapse #Relief,Baijnath
+T0950,Volunteers requested in Nahan. Need generator after flood #SOS,Nahan
+T0951,"Children and elderly trapped near Baijnath, requesting rescue team urgently #FloodRelief",Baijnath
+T0952,heavy rain has isolated villages near Kullu. Require sanitation kits immediately #SOS,Kullu
+T0953,"Children and elderly trapped near Nahan, requesting baby food urgently #Emergency",Nahan
+T0954,"Roads blocked in Nahan, residents need sanitation kits ASAP #Rescue",Nahan
+T0955,"Children and elderly trapped near Rampur, requesting ambulance urgently #HelpNeeded",Rampur
+T0956,"Roads blocked in Shimla, residents need rescue team ASAP #HelpNeeded",Shimla
+T0957,"Roads blocked in Nahan, residents need blankets ASAP #Relief",Nahan
+T0958,Families displaced near Rohru require oxygen cylinders immediately #Relief,Rohru
+T0959,"66 people stranded after cloudburst near Una, immediate rescue team required #FloodRelief",Una
+T0960,Volunteers requested in Rohru. Need medicine after bridge collapse #FloodRelief,Rohru
+T0961,HELP need oxygen cylinders urgently for 214 people stuck near Reckong Peo #SOS,Reckong Peo
+T0962,"Roads blocked in Chamba, residents need sanitation kits ASAP #HelpNeeded",Chamba
+T0963,Families displaced near Chamba require generator immediately #SOS,Chamba
+T0964,"Medical camp in Rohru running out of ambulance, patients waiting #FloodRelief",Rohru
+T0965,"Children and elderly trapped near Mandi, requesting oxygen cylinders urgently #disaster",Mandi
+T0966,"Medical camp in Keylong running out of baby food, patients waiting #Relief",Keylong
+T0967,"Children and elderly trapped near Jogindernagar, requesting medicine urgently #Relief",Jogindernagar
+T0968,Families displaced near Shimla require oxygen cylinders immediately #Emergency,Shimla
+T0969,"Roads blocked in Baijnath, residents need medicine ASAP #disaster",Baijnath
+T0970,HELP need medicine urgently for 94 people stuck near Kullu #disaster,Kullu
+T0971,HELP need fuel urgently for 64 people stuck near Jogindernagar #HimachalFloods,Jogindernagar
+T0972,Relief camp in Dharamshala reports shortage of blankets for 165 survivors #HelpNeeded,Dharamshala
+T0973,HELP need oxygen cylinders urgently for 204 people stuck near Baijnath #Relief,Baijnath
+T0974,Volunteers requested in Shimla. Need generator after road collapse #HimachalFloods,Shimla
+T0975,"Children and elderly trapped near Shimla, requesting generator urgently #FloodRelief",Shimla
+T0976,Volunteers requested in Manali. Need food after road collapse #HimachalFloods,Manali
+T0977,Relief camp in Reckong Peo reports shortage of doctor for 75 survivors #disaster,Reckong Peo
+T0978,Relief camp in Reckong Peo reports shortage of food for 238 survivors #Rescue,Reckong Peo
+T0979,bridge collapse has isolated villages near Una. Require ambulance immediately #HelpNeeded,Una
+T0980,"Medical camp in Keylong running out of transport, patients waiting #Emergency",Keylong
+T0981,"Medical camp in Mandi running out of food, patients waiting #Relief",Mandi
+T0982,Urgent appeal from Baijnath: need blankets for nearly 190 affected people #disaster,Baijnath
+T0983,Families displaced near Sundernagar require generator immediately #disaster,Sundernagar
+T0984,landslide has isolated villages near Kangra. Require generator immediately #Rescue,Kangra
+T0985,Urgent appeal from Sundernagar: need shelter for nearly 190 affected people #FloodRelief,Sundernagar
+T0986,Urgent appeal from Nahan: need rescue team for nearly 119 affected people #HelpNeeded,Nahan
+T0987,"Roads blocked in Una, residents need sanitation kits ASAP #Relief",Una
+T0988,Volunteers requested in Keylong. Need medical supplies after storm #HimachalFloods,Keylong
+T0989,HELP need fuel urgently for 294 people stuck near Kullu #HimachalFloods,Kullu
+T0990,"Roads blocked in Bilaspur, residents need oxygen cylinders ASAP #HimachalFloods",Bilaspur
+T0991,flood has isolated villages near Kangra. Require fuel immediately #HimachalFloods,Kangra
+T0992,Families displaced near Chamba require oxygen cylinders immediately #HelpNeeded,Chamba
+T0993,"231 people stranded after flood near Una, immediate rescue team required #Rescue",Una
+T0994,Families displaced near Keylong require sanitation kits immediately #HimachalFloods,Keylong
+T0995,Urgent appeal from Bilaspur: need baby food for nearly 77 affected people #HelpNeeded,Bilaspur
+T0996,heavy rain has isolated villages near Kullu. Require generator immediately #FloodRelief,Kullu
+T0997,Urgent appeal from Mandi: need generator for nearly 117 affected people #HelpNeeded,Mandi
+T0998,"93 people stranded after road collapse near Keylong, immediate rescue team required #HimachalFloods",Keylong
+T0999,"Children and elderly trapped near Reckong Peo, requesting medicine urgently #Emergency",Reckong Peo
+T1000,HELP need rescue team urgently for 179 people stuck near Nahan #disaster,Nahan
+T1001,HELP need fuel urgently for 259 people stuck near Baijnath #HimachalFloods,Baijnath
+T1002,"Medical camp in Dharamshala running out of baby food, patients waiting #disaster",Dharamshala
+T1003,heavy rain has isolated villages near Una. Require doctor immediately #Rescue,Una
+T1004,"Roads blocked in Una, residents need generator ASAP #FloodRelief",Una
+T1005,"283 people stranded after landslide near Chamba, immediate ambulance required #disaster",Chamba
+T1006,"Roads blocked in Bilaspur, residents need baby food ASAP #HimachalFloods",Bilaspur
+T1007,Families displaced near Solan require oxygen cylinders immediately #HelpNeeded,Solan
+T1008,"Roads blocked in Baijnath, residents need sanitation kits ASAP #Relief",Baijnath
+T1009,HELP need transport urgently for 216 people stuck near Mandi #FloodRelief,Mandi
+T1010,Relief camp in Shimla reports shortage of blankets for 248 survivors #HelpNeeded,Shimla
+T1011,"293 people stranded after bridge collapse near Palampur, immediate ambulance required #Emergency",Palampur
+T1012,"259 people stranded after cloudburst near Rohru, immediate oxygen cylinders required #FloodRelief",Rohru
+T1013,"Medical camp in Rohru running out of ambulance, patients waiting #Relief",Rohru
+T1014,"Roads blocked in Manali, residents need fuel ASAP #HimachalFloods",Manali
+T1015,HELP need generator urgently for 269 people stuck near Una #Relief,Una
+T1016,"Children and elderly trapped near Shimla, requesting transport urgently #HimachalFloods",Shimla
+T1017,"280 people stranded after bridge collapse near Chamba, immediate ambulance required #HelpNeeded",Chamba
+T1018,Families displaced near Nahan require fuel immediately #HimachalFloods,Nahan
+T1019,Relief camp in Sundernagar reports shortage of transport for 142 survivors #SOS,Sundernagar
+T1020,"216 people stranded after cloudburst near Hamirpur, immediate baby food required #Relief",Hamirpur
+T1021,flash flood has isolated villages near Una. Require doctor immediately #SOS,Una
+T1022,Relief camp in Hamirpur reports shortage of medical supplies for 78 survivors #Relief,Hamirpur
+T1023,"Roads blocked in Baijnath, residents need transport ASAP #FloodRelief",Baijnath
+T1024,Urgent appeal from Solan: need blankets for nearly 214 affected people #FloodRelief,Solan
+T1025,"Roads blocked in Keylong, residents need medicine ASAP #FloodRelief",Keylong
+T1026,"Children and elderly trapped near Jogindernagar, requesting sanitation kits urgently #HelpNeeded",Jogindernagar
+T1027,"Medical camp in Sundernagar running out of ambulance, patients waiting #Relief",Sundernagar
+T1028,"196 people stranded after road collapse near Una, immediate ambulance required #SOS",Una
+T1029,HELP need water urgently for 170 people stuck near Jogindernagar #HelpNeeded,Jogindernagar
+T1030,"203 people stranded after flood near Palampur, immediate sanitation kits required #disaster",Palampur
+T1031,Relief camp in Solan reports shortage of fuel for 241 survivors #Emergency,Solan
+T1032,Volunteers requested in Nahan. Need medicine after bridge collapse #SOS,Nahan
+T1033,"Roads blocked in Rampur, residents need baby food ASAP #HelpNeeded",Rampur
+T1034,"Roads blocked in Bilaspur, residents need baby food ASAP #HimachalFloods",Bilaspur
+T1035,"25 people stranded after cloudburst near Solan, immediate fuel required #HelpNeeded",Solan
+T1036,"89 people stranded after storm near Mandi, immediate medical supplies required #SOS",Mandi
+T1037,Relief camp in Manali reports shortage of medicine for 237 survivors #Relief,Manali
+T1038,Urgent appeal from Chamba: need transport for nearly 216 affected people #Relief,Chamba
+T1039,"Medical camp in Hamirpur running out of medical supplies, patients waiting #disaster",Hamirpur
+T1040,HELP need ambulance urgently for 37 people stuck near Reckong Peo #HimachalFloods,Reckong Peo
+T1041,"266 people stranded after bridge collapse near Jogindernagar, immediate transport required #FloodRelief",Jogindernagar
+T1042,"284 people stranded after road collapse near Manali, immediate rescue team required #Relief",Manali
+T1043,"261 people stranded after landslide near Reckong Peo, immediate sanitation kits required #Emergency",Reckong Peo
+T1044,road collapse has isolated villages near Sundernagar. Require generator immediately #disaster,Sundernagar
+T1045,Volunteers requested in Mandi. Need transport after storm #Relief,Mandi
+T1046,HELP need generator urgently for 105 people stuck near Palampur #Rescue,Palampur
+T1047,"Children and elderly trapped near Baijnath, requesting rescue team urgently #Rescue",Baijnath
+T1048,Families displaced near Jogindernagar require medical supplies immediately #Rescue,Jogindernagar
+T1049,Families displaced near Keylong require food immediately #FloodRelief,Keylong
+T1050,HELP need oxygen cylinders urgently for 151 people stuck near Manali #Rescue,Manali
+T1051,Urgent appeal from Dharamshala: need oxygen cylinders for nearly 248 affected people #HelpNeeded,Dharamshala
+T1052,heavy rain has isolated villages near Chamba. Require ambulance immediately #Relief,Chamba
+T1053,"Children and elderly trapped near Kullu, requesting shelter urgently #HelpNeeded",Kullu
+T1054,"Roads blocked in Rampur, residents need generator ASAP #Emergency",Rampur
+T1055,"155 people stranded after bridge collapse near Bilaspur, immediate oxygen cylinders required #disaster",Bilaspur
+T1056,Families displaced near Kullu require medical supplies immediately #SOS,Kullu
+T1057,"Children and elderly trapped near Keylong, requesting rescue team urgently #SOS",Keylong
+T1058,"Children and elderly trapped near Kangra, requesting medical supplies urgently #disaster",Kangra
+T1059,bridge collapse has isolated villages near Nahan. Require medicine immediately #disaster,Nahan
+T1060,Families displaced near Palampur require fuel immediately #Rescue,Palampur
+T1061,"Children and elderly trapped near Kangra, requesting generator urgently #Rescue",Kangra
+T1062,Urgent appeal from Hamirpur: need rescue team for nearly 112 affected people #HimachalFloods,Hamirpur
+T1063,Volunteers requested in Sundernagar. Need water after flood #FloodRelief,Sundernagar
+T1064,"Medical camp in Dharamshala running out of baby food, patients waiting #Relief",Dharamshala
+T1065,Relief camp in Solan reports shortage of ambulance for 32 survivors #disaster,Solan
+T1066,"81 people stranded after heavy rain near Shimla, immediate water required #FloodRelief",Shimla
+T1067,"Roads blocked in Baijnath, residents need medical supplies ASAP #HelpNeeded",Baijnath
+T1068,Families displaced near Kangra require ambulance immediately #FloodRelief,Kangra
+T1069,"102 people stranded after bridge collapse near Rampur, immediate rescue team required #Rescue",Rampur
+T1070,Urgent appeal from Kangra: need generator for nearly 218 affected people #SOS,Kangra
+T1071,"245 people stranded after road collapse near Kullu, immediate ambulance required #HelpNeeded",Kullu
+T1072,"Children and elderly trapped near Keylong, requesting sanitation kits urgently #SOS",Keylong
+T1073,"Children and elderly trapped near Dharamshala, requesting medical supplies urgently #Emergency",Dharamshala
+T1074,Relief camp in Kangra reports shortage of food for 56 survivors #FloodRelief,Kangra
+T1075,"Roads blocked in Kangra, residents need generator ASAP #disaster",Kangra
+T1076,"Roads blocked in Mandi, residents need sanitation kits ASAP #SOS",Mandi
+T1077,"Children and elderly trapped near Una, requesting sanitation kits urgently #disaster",Una
+T1078,"Medical camp in Keylong running out of blankets, patients waiting #FloodRelief",Keylong
+T1079,Urgent appeal from Mandi: need blankets for nearly 294 affected people #FloodRelief,Mandi
+T1080,"48 people stranded after road collapse near Una, immediate medicine required #SOS",Una
+T1081,Families displaced near Palampur require baby food immediately #FloodRelief,Palampur
+T1082,Families displaced near Bilaspur require medical supplies immediately #SOS,Bilaspur
+T1083,"269 people stranded after landslide near Nahan, immediate sanitation kits required #HimachalFloods",Nahan
+T1084,"Medical camp in Rohru running out of rescue team, patients waiting #HelpNeeded",Rohru
+T1085,"219 people stranded after heavy rain near Mandi, immediate rescue team required #Relief",Mandi
+T1086,"Children and elderly trapped near Sundernagar, requesting medicine urgently #Relief",Sundernagar
+T1087,HELP need water urgently for 192 people stuck near Mandi #disaster,Mandi
+T1088,"Roads blocked in Nahan, residents need food ASAP #Relief",Nahan
+T1089,"Children and elderly trapped near Jogindernagar, requesting doctor urgently #disaster",Jogindernagar
+T1090,HELP need transport urgently for 86 people stuck near Mandi #Emergency,Mandi
+T1091,"Children and elderly trapped near Chamba, requesting medicine urgently #Rescue",Chamba
+T1092,"Children and elderly trapped near Baijnath, requesting medical supplies urgently #FloodRelief",Baijnath
+T1093,Volunteers requested in Baijnath. Need generator after heavy rain #FloodRelief,Baijnath
+T1094,Relief camp in Una reports shortage of generator for 81 survivors #HimachalFloods,Una
+T1095,Relief camp in Sundernagar reports shortage of medical supplies for 43 survivors #Emergency,Sundernagar
+T1096,"Roads blocked in Chamba, residents need shelter ASAP #FloodRelief",Chamba
+T1097,"Medical camp in Rampur running out of medical supplies, patients waiting #HelpNeeded",Rampur
+T1098,"Roads blocked in Jogindernagar, residents need water ASAP #FloodRelief",Jogindernagar
+T1099,HELP need sanitation kits urgently for 23 people stuck near Mandi #FloodRelief,Mandi
+T1100,"Children and elderly trapped near Chamba, requesting sanitation kits urgently #Rescue",Chamba
+T1101,"Children and elderly trapped near Manali, requesting doctor urgently #Rescue",Manali
+T1102,"Children and elderly trapped near Rampur, requesting doctor urgently #disaster",Rampur
+T1103,HELP need food urgently for 234 people stuck near Baijnath #HimachalFloods,Baijnath
+T1104,"291 people stranded after heavy rain near Sundernagar, immediate doctor required #FloodRelief",Sundernagar
+T1105,Families displaced near Baijnath require shelter immediately #Relief,Baijnath
+T1106,"Children and elderly trapped near Kullu, requesting doctor urgently #HelpNeeded",Kullu
+T1107,Families displaced near Chamba require medical supplies immediately #disaster,Chamba
+T1108,HELP need blankets urgently for 252 people stuck near Bilaspur #HimachalFloods,Bilaspur
+T1109,HELP need rescue team urgently for 100 people stuck near Dharamshala #HelpNeeded,Dharamshala
+T1110,"Children and elderly trapped near Keylong, requesting baby food urgently #FloodRelief",Keylong
+T1111,Urgent appeal from Jogindernagar: need oxygen cylinders for nearly 121 affected people #SOS,Jogindernagar
+T1112,"136 people stranded after landslide near Hamirpur, immediate generator required #HimachalFloods",Hamirpur
+T1113,"Medical camp in Hamirpur running out of rescue team, patients waiting #Emergency",Hamirpur
+T1114,"Roads blocked in Shimla, residents need transport ASAP #disaster",Shimla
+T1115,Urgent appeal from Bilaspur: need sanitation kits for nearly 218 affected people #HelpNeeded,Bilaspur
+T1116,"Medical camp in Manali running out of transport, patients waiting #HimachalFloods",Manali
+T1117,"Roads blocked in Una, residents need medical supplies ASAP #disaster",Una
+T1118,"Roads blocked in Dharamshala, residents need fuel ASAP #Relief",Dharamshala
+T1119,Relief camp in Una reports shortage of doctor for 107 survivors #HelpNeeded,Una
+T1120,heavy rain has isolated villages near Sundernagar. Require fuel immediately #FloodRelief,Sundernagar
+T1121,Families displaced near Keylong require fuel immediately #Relief,Keylong
+T1122,Urgent appeal from Mandi: need rescue team for nearly 146 affected people #Emergency,Mandi
+T1123,Volunteers requested in Rampur. Need oxygen cylinders after heavy rain #HelpNeeded,Rampur
+T1124,storm has isolated villages near Kullu. Require water immediately #disaster,Kullu
+T1125,"Medical camp in Nahan running out of transport, patients waiting #Relief",Nahan
+T1126,"Roads blocked in Shimla, residents need baby food ASAP #SOS",Shimla
+T1127,"Children and elderly trapped near Palampur, requesting ambulance urgently #FloodRelief",Palampur
+T1128,"Children and elderly trapped near Solan, requesting medical supplies urgently #disaster",Solan
+T1129,"Children and elderly trapped near Manali, requesting fuel urgently #HelpNeeded",Manali
+T1130,landslide has isolated villages near Mandi. Require fuel immediately #SOS,Mandi
+T1131,Relief camp in Kullu reports shortage of ambulance for 297 survivors #Rescue,Kullu
+T1132,landslide has isolated villages near Bilaspur. Require generator immediately #HimachalFloods,Bilaspur
+T1133,Urgent appeal from Palampur: need sanitation kits for nearly 216 affected people #FloodRelief,Palampur
+T1134,"Roads blocked in Rohru, residents need oxygen cylinders ASAP #HimachalFloods",Rohru
+T1135,Urgent appeal from Sundernagar: need rescue team for nearly 90 affected people #Emergency,Sundernagar
+T1136,"Medical camp in Hamirpur running out of baby food, patients waiting #Relief",Hamirpur
+T1137,HELP need shelter urgently for 161 people stuck near Una #SOS,Una
+T1138,bridge collapse has isolated villages near Shimla. Require shelter immediately #Relief,Shimla
+T1139,landslide has isolated villages near Reckong Peo. Require fuel immediately #Relief,Reckong Peo
+T1140,"Children and elderly trapped near Solan, requesting transport urgently #FloodRelief",Solan
+T1141,"167 people stranded after flash flood near Shimla, immediate food required #HelpNeeded",Shimla
+T1142,"Children and elderly trapped near Dharamshala, requesting medical supplies urgently #FloodRelief",Dharamshala
+T1143,Volunteers requested in Manali. Need fuel after heavy rain #disaster,Manali
+T1144,Volunteers requested in Sundernagar. Need sanitation kits after cloudburst #Relief,Sundernagar
+T1145,"116 people stranded after flood near Rohru, immediate rescue team required #Rescue",Rohru
+T1146,Relief camp in Mandi reports shortage of fuel for 230 survivors #HimachalFloods,Mandi
+T1147,bridge collapse has isolated villages near Una. Require medicine immediately #Relief,Una
+T1148,"Roads blocked in Rohru, residents need transport ASAP #HelpNeeded",Rohru
+T1149,HELP need doctor urgently for 167 people stuck near Kangra #HimachalFloods,Kangra
+T1150,Relief camp in Manali reports shortage of shelter for 105 survivors #Relief,Manali
+T1151,"Roads blocked in Chamba, residents need rescue team ASAP #HelpNeeded",Chamba
+T1152,Relief camp in Chamba reports shortage of doctor for 182 survivors #disaster,Chamba
+T1153,"Medical camp in Manali running out of transport, patients waiting #HimachalFloods",Manali
+T1154,"Roads blocked in Sundernagar, residents need rescue team ASAP #HimachalFloods",Sundernagar
+T1155,HELP need transport urgently for 82 people stuck near Palampur #Rescue,Palampur
+T1156,Urgent appeal from Nahan: need sanitation kits for nearly 254 affected people #HelpNeeded,Nahan
+T1157,Families displaced near Manali require water immediately #Rescue,Manali
+T1158,"193 people stranded after cloudburst near Jogindernagar, immediate medicine required #Relief",Jogindernagar
+T1159,Families displaced near Keylong require sanitation kits immediately #HelpNeeded,Keylong
+T1160,"202 people stranded after heavy rain near Mandi, immediate blankets required #Relief",Mandi
+T1161,"Medical camp in Una running out of water, patients waiting #Emergency",Una
+T1162,Volunteers requested in Mandi. Need food after storm #FloodRelief,Mandi
+T1163,Volunteers requested in Bilaspur. Need transport after bridge collapse #disaster,Bilaspur
+T1164,Urgent appeal from Manali: need rescue team for nearly 217 affected people #HimachalFloods,Manali
+T1165,"Children and elderly trapped near Mandi, requesting ambulance urgently #HimachalFloods",Mandi
+T1166,"Children and elderly trapped near Sundernagar, requesting food urgently #Relief",Sundernagar
+T1167,Relief camp in Solan reports shortage of medical supplies for 91 survivors #SOS,Solan
+T1168,"Children and elderly trapped near Baijnath, requesting food urgently #Emergency",Baijnath
+T1169,HELP need shelter urgently for 65 people stuck near Reckong Peo #SOS,Reckong Peo
+T1170,road collapse has isolated villages near Rampur. Require medicine immediately #SOS,Rampur
+T1171,Volunteers requested in Rohru. Need rescue team after cloudburst #Emergency,Rohru
+T1172,Relief camp in Solan reports shortage of baby food for 174 survivors #disaster,Solan
+T1173,HELP need transport urgently for 33 people stuck near Solan #Emergency,Solan
+T1174,Families displaced near Manali require ambulance immediately #Relief,Manali
+T1175,"34 people stranded after storm near Rampur, immediate medical supplies required #Emergency",Rampur
+T1176,Relief camp in Kangra reports shortage of transport for 266 survivors #HimachalFloods,Kangra
+T1177,Urgent appeal from Rampur: need fuel for nearly 81 affected people #Relief,Rampur
+T1178,Relief camp in Reckong Peo reports shortage of rescue team for 103 survivors #Rescue,Reckong Peo
+T1179,Urgent appeal from Kullu: need medical supplies for nearly 89 affected people #Relief,Kullu
+T1180,Urgent appeal from Chamba: need water for nearly 234 affected people #HimachalFloods,Chamba
+T1181,"Medical camp in Kullu running out of ambulance, patients waiting #FloodRelief",Kullu
+T1182,Urgent appeal from Chamba: need generator for nearly 298 affected people #HelpNeeded,Chamba
+T1183,"205 people stranded after road collapse near Una, immediate fuel required #Rescue",Una
+T1184,"Roads blocked in Sundernagar, residents need oxygen cylinders ASAP #HelpNeeded",Sundernagar
+T1185,Urgent appeal from Reckong Peo: need ambulance for nearly 230 affected people #Relief,Reckong Peo
+T1186,"Medical camp in Chamba running out of food, patients waiting #HelpNeeded",Chamba
+T1187,"255 people stranded after landslide near Bilaspur, immediate generator required #SOS",Bilaspur
+T1188,Urgent appeal from Dharamshala: need fuel for nearly 265 affected people #disaster,Dharamshala
+T1189,Relief camp in Solan reports shortage of rescue team for 246 survivors #HelpNeeded,Solan
+T1190,HELP need generator urgently for 175 people stuck near Reckong Peo #HelpNeeded,Reckong Peo
+T1191,Families displaced near Dharamshala require doctor immediately #HelpNeeded,Dharamshala
+T1192,"237 people stranded after cloudburst near Manali, immediate doctor required #FloodRelief",Manali
+T1193,"Medical camp in Shimla running out of water, patients waiting #SOS",Shimla
+T1194,Families displaced near Dharamshala require water immediately #Relief,Dharamshala
+T1195,"69 people stranded after road collapse near Kullu, immediate food required #disaster",Kullu
+T1196,HELP need doctor urgently for 199 people stuck near Baijnath #HelpNeeded,Baijnath
+T1197,"Roads blocked in Shimla, residents need medical supplies ASAP #HimachalFloods",Shimla
+T1198,Relief camp in Reckong Peo reports shortage of generator for 70 survivors #FloodRelief,Reckong Peo
+T1199,"Roads blocked in Mandi, residents need baby food ASAP #Emergency",Mandi
+T1200,"Children and elderly trapped near Sundernagar, requesting water urgently #Emergency",Sundernagar
+T1201,"Roads blocked in Palampur, residents need rescue team ASAP #Relief",Palampur
+T1202,"Medical camp in Palampur running out of blankets, patients waiting #Emergency",Palampur
+T1203,"258 people stranded after bridge collapse near Rampur, immediate food required #FloodRelief",Rampur
+T1204,storm has isolated villages near Reckong Peo. Require medical supplies immediately #HimachalFloods,Reckong Peo
+T1205,Volunteers requested in Kullu. Need food after bridge collapse #Relief,Kullu
+T1206,road collapse has isolated villages near Solan. Require transport immediately #Relief,Solan
+T1207,"Children and elderly trapped near Rampur, requesting ambulance urgently #Emergency",Rampur
+T1208,Volunteers requested in Palampur. Need medical supplies after flood #Relief,Palampur
+T1209,Volunteers requested in Rohru. Need baby food after landslide #FloodRelief,Rohru
+T1210,Urgent appeal from Nahan: need rescue team for nearly 53 affected people #HelpNeeded,Nahan
+T1211,"Medical camp in Bilaspur running out of shelter, patients waiting #SOS",Bilaspur
+T1212,Volunteers requested in Rampur. Need rescue team after storm #Rescue,Rampur
+T1213,Families displaced near Palampur require transport immediately #Relief,Palampur
+T1214,Families displaced near Manali require generator immediately #FloodRelief,Manali
+T1215,"35 people stranded after heavy rain near Keylong, immediate transport required #HelpNeeded",Keylong
+T1216,"Roads blocked in Kullu, residents need fuel ASAP #Relief",Kullu
+T1217,Relief camp in Nahan reports shortage of oxygen cylinders for 175 survivors #HelpNeeded,Nahan
+T1218,"Medical camp in Baijnath running out of food, patients waiting #Relief",Baijnath
+T1219,Families displaced near Solan require medicine immediately #Relief,Solan
+T1220,"240 people stranded after flood near Sundernagar, immediate shelter required #disaster",Sundernagar
+T1221,"Children and elderly trapped near Nahan, requesting transport urgently #SOS",Nahan
+T1222,"Children and elderly trapped near Kullu, requesting water urgently #Rescue",Kullu
+T1223,"269 people stranded after road collapse near Rampur, immediate medical supplies required #SOS",Rampur
+T1224,storm has isolated villages near Jogindernagar. Require medicine immediately #Relief,Jogindernagar
+T1225,"Children and elderly trapped near Chamba, requesting baby food urgently #SOS",Chamba
+T1226,HELP need blankets urgently for 184 people stuck near Jogindernagar #Rescue,Jogindernagar
+T1227,Urgent appeal from Mandi: need oxygen cylinders for nearly 207 affected people #HelpNeeded,Mandi
+T1228,Volunteers requested in Jogindernagar. Need water after bridge collapse #SOS,Jogindernagar
+T1229,"Medical camp in Palampur running out of shelter, patients waiting #HimachalFloods",Palampur
+T1230,Families displaced near Hamirpur require doctor immediately #FloodRelief,Hamirpur
+T1231,Urgent appeal from Dharamshala: need shelter for nearly 295 affected people #disaster,Dharamshala
+T1232,HELP need transport urgently for 156 people stuck near Kullu #SOS,Kullu
+T1233,Relief camp in Keylong reports shortage of oxygen cylinders for 213 survivors #HimachalFloods,Keylong
+T1234,"Medical camp in Nahan running out of shelter, patients waiting #Relief",Nahan
+T1235,Urgent appeal from Una: need transport for nearly 173 affected people #HelpNeeded,Una
+T1236,"Medical camp in Rampur running out of doctor, patients waiting #FloodRelief",Rampur
+T1237,"Medical camp in Solan running out of ambulance, patients waiting #Rescue",Solan
+T1238,Families displaced near Baijnath require rescue team immediately #FloodRelief,Baijnath
+T1239,Urgent appeal from Shimla: need oxygen cylinders for nearly 127 affected people #SOS,Shimla
+T1240,road collapse has isolated villages near Shimla. Require medicine immediately #Rescue,Shimla
+T1241,Relief camp in Una reports shortage of doctor for 148 survivors #SOS,Una
+T1242,"Roads blocked in Reckong Peo, residents need transport ASAP #disaster",Reckong Peo
+T1243,heavy rain has isolated villages near Jogindernagar. Require transport immediately #Relief,Jogindernagar
+T1244,"Medical camp in Baijnath running out of fuel, patients waiting #disaster",Baijnath
+T1245,Families displaced near Palampur require transport immediately #Emergency,Palampur
+T1246,Volunteers requested in Rampur. Need blankets after bridge collapse #FloodRelief,Rampur
+T1247,Relief camp in Kangra reports shortage of fuel for 151 survivors #HelpNeeded,Kangra
+T1248,"Medical camp in Hamirpur running out of blankets, patients waiting #FloodRelief",Hamirpur
+T1249,road collapse has isolated villages near Mandi. Require doctor immediately #Relief,Mandi
+T1250,Families displaced near Rampur require blankets immediately #Emergency,Rampur
+T1251,HELP need water urgently for 110 people stuck near Manali #Rescue,Manali
+T1252,Urgent appeal from Keylong: need generator for nearly 62 affected people #disaster,Keylong
+T1253,"206 people stranded after landslide near Baijnath, immediate ambulance required #SOS",Baijnath
+T1254,Relief camp in Nahan reports shortage of fuel for 77 survivors #Emergency,Nahan
+T1255,"274 people stranded after landslide near Reckong Peo, immediate sanitation kits required #Rescue",Reckong Peo
+T1256,Relief camp in Hamirpur reports shortage of oxygen cylinders for 188 survivors #HimachalFloods,Hamirpur
+T1257,"Roads blocked in Nahan, residents need generator ASAP #SOS",Nahan
+T1258,Volunteers requested in Dharamshala. Need medical supplies after heavy rain #Rescue,Dharamshala
+T1259,Urgent appeal from Kangra: need fuel for nearly 293 affected people #Relief,Kangra
+T1260,Families displaced near Dharamshala require shelter immediately #Relief,Dharamshala
+T1261,HELP need shelter urgently for 177 people stuck near Manali #HimachalFloods,Manali
+T1262,flood has isolated villages near Baijnath. Require water immediately #Emergency,Baijnath
+T1263,"Medical camp in Nahan running out of ambulance, patients waiting #FloodRelief",Nahan
+T1264,Families displaced near Rohru require blankets immediately #SOS,Rohru
+T1265,"Roads blocked in Shimla, residents need sanitation kits ASAP #Rescue",Shimla
+T1266,Families displaced near Rohru require medicine immediately #SOS,Rohru
+T1267,Urgent appeal from Shimla: need fuel for nearly 231 affected people #Relief,Shimla
+T1268,landslide has isolated villages near Rampur. Require sanitation kits immediately #HelpNeeded,Rampur
+T1269,HELP need shelter urgently for 252 people stuck near Shimla #HimachalFloods,Shimla
+T1270,HELP need medicine urgently for 89 people stuck near Kullu #Relief,Kullu
+T1271,"62 people stranded after road collapse near Nahan, immediate doctor required #HimachalFloods",Nahan
+T1272,"Children and elderly trapped near Chamba, requesting doctor urgently #SOS",Chamba
+T1273,Relief camp in Keylong reports shortage of fuel for 108 survivors #Rescue,Keylong
+T1274,Volunteers requested in Una. Need generator after road collapse #Emergency,Una
+T1275,HELP need medical supplies urgently for 134 people stuck near Palampur #SOS,Palampur
+T1276,"Medical camp in Mandi running out of sanitation kits, patients waiting #FloodRelief",Mandi
+T1277,Relief camp in Kangra reports shortage of rescue team for 225 survivors #disaster,Kangra
+T1278,Urgent appeal from Rampur: need oxygen cylinders for nearly 65 affected people #HelpNeeded,Rampur
+T1279,Volunteers requested in Chamba. Need oxygen cylinders after landslide #disaster,Chamba
+T1280,"Medical camp in Rohru running out of fuel, patients waiting #FloodRelief",Rohru
+T1281,Volunteers requested in Bilaspur. Need fuel after road collapse #Rescue,Bilaspur
+T1282,"Medical camp in Manali running out of blankets, patients waiting #Emergency",Manali
+T1283,Families displaced near Rampur require medical supplies immediately #HelpNeeded,Rampur
+T1284,Relief camp in Kangra reports shortage of doctor for 209 survivors #Emergency,Kangra
+T1285,Urgent appeal from Rohru: need food for nearly 88 affected people #Relief,Rohru
+T1286,Relief camp in Nahan reports shortage of medicine for 236 survivors #SOS,Nahan
+T1287,Urgent appeal from Kangra: need food for nearly 46 affected people #disaster,Kangra
+T1288,Families displaced near Hamirpur require transport immediately #disaster,Hamirpur
+T1289,Urgent appeal from Reckong Peo: need oxygen cylinders for nearly 222 affected people #Rescue,Reckong Peo
+T1290,"Roads blocked in Manali, residents need sanitation kits ASAP #HelpNeeded",Manali
+T1291,"87 people stranded after bridge collapse near Reckong Peo, immediate transport required #Relief",Reckong Peo
+T1292,"153 people stranded after flash flood near Una, immediate rescue team required #HelpNeeded",Una
+T1293,Urgent appeal from Una: need water for nearly 163 affected people #Relief,Una
+T1294,Urgent appeal from Rampur: need ambulance for nearly 284 affected people #Rescue,Rampur
+T1295,"Roads blocked in Rampur, residents need sanitation kits ASAP #HimachalFloods",Rampur
+T1296,"Roads blocked in Sundernagar, residents need fuel ASAP #disaster",Sundernagar
+T1297,Families displaced near Kullu require doctor immediately #disaster,Kullu
+T1298,"Children and elderly trapped near Chamba, requesting rescue team urgently #SOS",Chamba
+T1299,"Children and elderly trapped near Kullu, requesting transport urgently #Relief",Kullu
+T1300,"198 people stranded after cloudburst near Dharamshala, immediate fuel required #FloodRelief",Dharamshala
+T1301,road collapse has isolated villages near Bilaspur. Require fuel immediately #HelpNeeded,Bilaspur
+T1302,Relief camp in Kangra reports shortage of oxygen cylinders for 289 survivors #disaster,Kangra
+T1303,"275 people stranded after landslide near Chamba, immediate blankets required #Emergency",Chamba
+T1304,Urgent appeal from Una: need water for nearly 221 affected people #FloodRelief,Una
+T1305,HELP need sanitation kits urgently for 98 people stuck near Jogindernagar #HimachalFloods,Jogindernagar
+T1306,Relief camp in Shimla reports shortage of transport for 157 survivors #Relief,Shimla
+T1307,Relief camp in Mandi reports shortage of shelter for 186 survivors #Relief,Mandi
+T1308,HELP need doctor urgently for 185 people stuck near Manali #Rescue,Manali
+T1309,Families displaced near Shimla require baby food immediately #FloodRelief,Shimla
+T1310,"Medical camp in Chamba running out of doctor, patients waiting #FloodRelief",Chamba
+T1311,"98 people stranded after flash flood near Chamba, immediate blankets required #Rescue",Chamba
+T1312,Urgent appeal from Solan: need transport for nearly 87 affected people #Rescue,Solan
+T1313,"Children and elderly trapped near Dharamshala, requesting fuel urgently #Emergency",Dharamshala
+T1314,Volunteers requested in Nahan. Need transport after road collapse #SOS,Nahan
+T1315,"238 people stranded after cloudburst near Palampur, immediate oxygen cylinders required #SOS",Palampur
+T1316,"Roads blocked in Kullu, residents need baby food ASAP #Relief",Kullu
+T1317,Volunteers requested in Keylong. Need baby food after landslide #Rescue,Keylong
+T1318,"Roads blocked in Shimla, residents need sanitation kits ASAP #Rescue",Shimla
+T1319,Relief camp in Solan reports shortage of fuel for 171 survivors #SOS,Solan
+T1320,"282 people stranded after landslide near Kullu, immediate baby food required #disaster",Kullu
+T1321,Relief camp in Reckong Peo reports shortage of blankets for 257 survivors #FloodRelief,Reckong Peo
+T1322,HELP need shelter urgently for 277 people stuck near Kangra #FloodRelief,Kangra
+T1323,Volunteers requested in Dharamshala. Need rescue team after storm #HelpNeeded,Dharamshala
+T1324,Relief camp in Kullu reports shortage of food for 180 survivors #Rescue,Kullu
+T1325,"Roads blocked in Rohru, residents need generator ASAP #Rescue",Rohru
+T1326,Volunteers requested in Bilaspur. Need medical supplies after landslide #Rescue,Bilaspur
+T1327,HELP need water urgently for 79 people stuck near Sundernagar #SOS,Sundernagar
+T1328,Relief camp in Chamba reports shortage of medicine for 227 survivors #Relief,Chamba
+T1329,"174 people stranded after bridge collapse near Keylong, immediate ambulance required #SOS",Keylong
+T1330,HELP need medical supplies urgently for 77 people stuck near Manali #Emergency,Manali
+T1331,"Roads blocked in Bilaspur, residents need fuel ASAP #Emergency",Bilaspur
+T1332,"Children and elderly trapped near Hamirpur, requesting blankets urgently #FloodRelief",Hamirpur
+T1333,"Roads blocked in Manali, residents need transport ASAP #disaster",Manali
+T1334,HELP need rescue team urgently for 261 people stuck near Manali #Relief,Manali
+T1335,Relief camp in Rohru reports shortage of oxygen cylinders for 170 survivors #Emergency,Rohru
+T1336,Volunteers requested in Nahan. Need water after bridge collapse #disaster,Nahan
+T1337,"Children and elderly trapped near Rampur, requesting fuel urgently #Rescue",Rampur
+T1338,storm has isolated villages near Nahan. Require transport immediately #Emergency,Nahan
+T1339,Volunteers requested in Mandi. Need blankets after bridge collapse #FloodRelief,Mandi
+T1340,Volunteers requested in Keylong. Need food after storm #HimachalFloods,Keylong
+T1341,Urgent appeal from Mandi: need medical supplies for nearly 260 affected people #Emergency,Mandi
+T1342,"Roads blocked in Rohru, residents need doctor ASAP #HimachalFloods",Rohru
+T1343,"Children and elderly trapped near Solan, requesting rescue team urgently #SOS",Solan
+T1344,"Children and elderly trapped near Chamba, requesting oxygen cylinders urgently #Rescue",Chamba
+T1345,"271 people stranded after heavy rain near Manali, immediate medical supplies required #HelpNeeded",Manali
+T1346,road collapse has isolated villages near Rampur. Require transport immediately #Emergency,Rampur
+T1347,"Roads blocked in Kullu, residents need water ASAP #Rescue",Kullu
+T1348,Volunteers requested in Chamba. Need fuel after flood #FloodRelief,Chamba
+T1349,"Children and elderly trapped near Dharamshala, requesting oxygen cylinders urgently #FloodRelief",Dharamshala
+T1350,"Roads blocked in Kangra, residents need shelter ASAP #disaster",Kangra
+T1351,"Children and elderly trapped near Reckong Peo, requesting oxygen cylinders urgently #disaster",Reckong Peo
+T1352,"279 people stranded after landslide near Dharamshala, immediate food required #disaster",Dharamshala
+T1353,"Roads blocked in Chamba, residents need medicine ASAP #Emergency",Chamba
+T1354,"Roads blocked in Solan, residents need rescue team ASAP #Relief",Solan
+T1355,"Children and elderly trapped near Palampur, requesting shelter urgently #FloodRelief",Palampur
+T1356,Urgent appeal from Rampur: need generator for nearly 262 affected people #Emergency,Rampur
+T1357,Urgent appeal from Solan: need baby food for nearly 156 affected people #FloodRelief,Solan
+T1358,Volunteers requested in Rampur. Need shelter after heavy rain #HelpNeeded,Rampur
+T1359,"Children and elderly trapped near Hamirpur, requesting medical supplies urgently #SOS",Hamirpur
+T1360,"Roads blocked in Reckong Peo, residents need generator ASAP #disaster",Reckong Peo
+T1361,Urgent appeal from Mandi: need rescue team for nearly 193 affected people #FloodRelief,Mandi
+T1362,Volunteers requested in Nahan. Need generator after cloudburst #SOS,Nahan
+T1363,Families displaced near Kullu require medicine immediately #disaster,Kullu
+T1364,HELP need blankets urgently for 196 people stuck near Rampur #HimachalFloods,Rampur
+T1365,"Medical camp in Kangra running out of sanitation kits, patients waiting #SOS",Kangra
+T1366,"Medical camp in Sundernagar running out of oxygen cylinders, patients waiting #HimachalFloods",Sundernagar
+T1367,"Roads blocked in Solan, residents need food ASAP #HimachalFloods",Solan
+T1368,road collapse has isolated villages near Reckong Peo. Require baby food immediately #Emergency,Reckong Peo
+T1369,HELP need ambulance urgently for 31 people stuck near Sundernagar #HelpNeeded,Sundernagar
+T1370,Volunteers requested in Sundernagar. Need oxygen cylinders after road collapse #Emergency,Sundernagar
+T1371,flood has isolated villages near Reckong Peo. Require food immediately #HimachalFloods,Reckong Peo
+T1372,Families displaced near Palampur require food immediately #FloodRelief,Palampur
+T1373,"Medical camp in Jogindernagar running out of rescue team, patients waiting #Relief",Jogindernagar
+T1374,Families displaced near Jogindernagar require oxygen cylinders immediately #HimachalFloods,Jogindernagar
+T1375,"Medical camp in Jogindernagar running out of medicine, patients waiting #SOS",Jogindernagar
+T1376,"252 people stranded after heavy rain near Dharamshala, immediate shelter required #HimachalFloods",Dharamshala
+T1377,"61 people stranded after flash flood near Manali, immediate rescue team required #SOS",Manali
+T1378,"Children and elderly trapped near Kullu, requesting blankets urgently #Relief",Kullu
+T1379,Relief camp in Shimla reports shortage of shelter for 155 survivors #SOS,Shimla
+T1380,Volunteers requested in Keylong. Need medicine after flash flood #Relief,Keylong
+T1381,"Roads blocked in Chamba, residents need medical supplies ASAP #Relief",Chamba
+T1382,"Children and elderly trapped near Reckong Peo, requesting fuel urgently #Emergency",Reckong Peo
+T1383,Relief camp in Kullu reports shortage of rescue team for 80 survivors #HimachalFloods,Kullu
+T1384,HELP need food urgently for 168 people stuck near Rampur #HimachalFloods,Rampur
+T1385,Urgent appeal from Reckong Peo: need medical supplies for nearly 176 affected people #HimachalFloods,Reckong Peo
+T1386,"Roads blocked in Solan, residents need ambulance ASAP #disaster",Solan
+T1387,"Medical camp in Jogindernagar running out of blankets, patients waiting #Rescue",Jogindernagar
+T1388,storm has isolated villages near Chamba. Require fuel immediately #disaster,Chamba
+T1389,Relief camp in Palampur reports shortage of food for 266 survivors #SOS,Palampur
+T1390,"Children and elderly trapped near Solan, requesting oxygen cylinders urgently #HimachalFloods",Solan
+T1391,"Children and elderly trapped near Baijnath, requesting medical supplies urgently #Relief",Baijnath
+T1392,Volunteers requested in Manali. Need fuel after bridge collapse #FloodRelief,Manali
+T1393,HELP need sanitation kits urgently for 296 people stuck near Hamirpur #HimachalFloods,Hamirpur
+T1394,HELP need rescue team urgently for 104 people stuck near Rohru #FloodRelief,Rohru
+T1395,"Medical camp in Jogindernagar running out of medicine, patients waiting #FloodRelief",Jogindernagar
+T1396,flood has isolated villages near Baijnath. Require baby food immediately #Emergency,Baijnath
+T1397,"Medical camp in Mandi running out of food, patients waiting #disaster",Mandi
+T1398,Relief camp in Hamirpur reports shortage of fuel for 293 survivors #FloodRelief,Hamirpur
+T1399,Urgent appeal from Una: need blankets for nearly 31 affected people #Relief,Una
+T1400,Urgent appeal from Rampur: need medical supplies for nearly 290 affected people #disaster,Rampur
+T1401,landslide has isolated villages near Nahan. Require ambulance immediately #FloodRelief,Nahan
+T1402,"150 people stranded after cloudburst near Chamba, immediate ambulance required #HelpNeeded",Chamba
+T1403,Relief camp in Manali reports shortage of ambulance for 50 survivors #HelpNeeded,Manali
+T1404,Volunteers requested in Una. Need medical supplies after flood #disaster,Una
+T1405,Families displaced near Dharamshala require shelter immediately #SOS,Dharamshala
+T1406,"Medical camp in Nahan running out of fuel, patients waiting #disaster",Nahan
+T1407,heavy rain has isolated villages near Baijnath. Require oxygen cylinders immediately #Relief,Baijnath
+T1408,"Children and elderly trapped near Nahan, requesting food urgently #disaster",Nahan
+T1409,Volunteers requested in Sundernagar. Need blankets after landslide #Relief,Sundernagar
+T1410,"Medical camp in Hamirpur running out of sanitation kits, patients waiting #Rescue",Hamirpur
+T1411,"Children and elderly trapped near Sundernagar, requesting medicine urgently #Rescue",Sundernagar
+T1412,heavy rain has isolated villages near Shimla. Require fuel immediately #HelpNeeded,Shimla
+T1413,HELP need generator urgently for 251 people stuck near Chamba #SOS,Chamba
+T1414,HELP need fuel urgently for 105 people stuck near Mandi #Rescue,Mandi
+T1415,Volunteers requested in Kullu. Need sanitation kits after storm #Rescue,Kullu
+T1416,"Roads blocked in Palampur, residents need fuel ASAP #Rescue",Palampur
+T1417,Volunteers requested in Sundernagar. Need oxygen cylinders after landslide #Rescue,Sundernagar
+T1418,"Medical camp in Dharamshala running out of fuel, patients waiting #Rescue",Dharamshala
+T1419,"Children and elderly trapped near Baijnath, requesting baby food urgently #HimachalFloods",Baijnath
+T1420,"Children and elderly trapped near Kangra, requesting doctor urgently #HimachalFloods",Kangra
+T1421,Relief camp in Baijnath reports shortage of shelter for 21 survivors #HelpNeeded,Baijnath
+T1422,flood has isolated villages near Keylong. Require water immediately #HelpNeeded,Keylong
+T1423,flash flood has isolated villages near Keylong. Require generator immediately #FloodRelief,Keylong
+T1424,Volunteers requested in Mandi. Need sanitation kits after storm #FloodRelief,Mandi
+T1425,"24 people stranded after flash flood near Baijnath, immediate shelter required #HelpNeeded",Baijnath
+T1426,"Medical camp in Rohru running out of shelter, patients waiting #Relief",Rohru
+T1427,"118 people stranded after road collapse near Mandi, immediate generator required #HimachalFloods",Mandi
+T1428,"Children and elderly trapped near Baijnath, requesting medicine urgently #Emergency",Baijnath
+T1429,HELP need water urgently for 127 people stuck near Palampur #Relief,Palampur
+T1430,Relief camp in Bilaspur reports shortage of fuel for 162 survivors #FloodRelief,Bilaspur
+T1431,"109 people stranded after cloudburst near Reckong Peo, immediate transport required #Emergency",Reckong Peo
+T1432,Relief camp in Jogindernagar reports shortage of medical supplies for 152 survivors #HelpNeeded,Jogindernagar
+T1433,road collapse has isolated villages near Hamirpur. Require sanitation kits immediately #Emergency,Hamirpur
+T1434,HELP need ambulance urgently for 238 people stuck near Baijnath #disaster,Baijnath
+T1435,flash flood has isolated villages near Una. Require blankets immediately #Rescue,Una
+T1436,HELP need transport urgently for 134 people stuck near Rohru #disaster,Rohru
+T1437,HELP need sanitation kits urgently for 181 people stuck near Kangra #Relief,Kangra
+T1438,"Medical camp in Nahan running out of doctor, patients waiting #FloodRelief",Nahan
+T1439,Urgent appeal from Rampur: need food for nearly 104 affected people #Emergency,Rampur
+T1440,Volunteers requested in Solan. Need food after landslide #disaster,Solan
+T1441,"146 people stranded after bridge collapse near Mandi, immediate oxygen cylinders required #Rescue",Mandi
+T1442,bridge collapse has isolated villages near Keylong. Require doctor immediately #disaster,Keylong
+T1443,Relief camp in Hamirpur reports shortage of food for 248 survivors #FloodRelief,Hamirpur
+T1444,Urgent appeal from Dharamshala: need food for nearly 213 affected people #disaster,Dharamshala
+T1445,HELP need generator urgently for 246 people stuck near Shimla #disaster,Shimla
+T1446,HELP need oxygen cylinders urgently for 72 people stuck near Solan #FloodRelief,Solan
+T1447,"225 people stranded after road collapse near Sundernagar, immediate water required #SOS",Sundernagar
+T1448,"Children and elderly trapped near Baijnath, requesting generator urgently #Emergency",Baijnath
+T1449,HELP need transport urgently for 193 people stuck near Nahan #FloodRelief,Nahan
+T1450,"75 people stranded after bridge collapse near Rohru, immediate baby food required #Emergency",Rohru
+T1451,landslide has isolated villages near Mandi. Require oxygen cylinders immediately #Emergency,Mandi
+T1452,"Roads blocked in Kangra, residents need shelter ASAP #Relief",Kangra
+T1453,Families displaced near Hamirpur require medical supplies immediately #disaster,Hamirpur
+T1454,"Roads blocked in Jogindernagar, residents need blankets ASAP #Rescue",Jogindernagar
+T1455,Urgent appeal from Manali: need transport for nearly 169 affected people #HimachalFloods,Manali
+T1456,cloudburst has isolated villages near Mandi. Require baby food immediately #disaster,Mandi
+T1457,"Medical camp in Sundernagar running out of fuel, patients waiting #SOS",Sundernagar
+T1458,"Medical camp in Bilaspur running out of medicine, patients waiting #FloodRelief",Bilaspur
+T1459,Relief camp in Keylong reports shortage of rescue team for 191 survivors #HimachalFloods,Keylong
+T1460,"Children and elderly trapped near Solan, requesting blankets urgently #HelpNeeded",Solan
+T1461,"Medical camp in Kullu running out of transport, patients waiting #disaster",Kullu
+T1462,Urgent appeal from Rohru: need oxygen cylinders for nearly 266 affected people #Emergency,Rohru
+T1463,Urgent appeal from Nahan: need doctor for nearly 23 affected people #HelpNeeded,Nahan
+T1464,"Roads blocked in Mandi, residents need food ASAP #disaster",Mandi
+T1465,HELP need transport urgently for 42 people stuck near Solan #HimachalFloods,Solan
+T1466,Families displaced near Bilaspur require doctor immediately #HelpNeeded,Bilaspur
+T1467,HELP need shelter urgently for 120 people stuck near Chamba #HelpNeeded,Chamba
+T1468,"Roads blocked in Chamba, residents need fuel ASAP #FloodRelief",Chamba
+T1469,Families displaced near Nahan require medicine immediately #HimachalFloods,Nahan
+T1470,bridge collapse has isolated villages near Rohru. Require doctor immediately #HimachalFloods,Rohru
+T1471,"Roads blocked in Baijnath, residents need sanitation kits ASAP #FloodRelief",Baijnath
+T1472,Volunteers requested in Manali. Need generator after heavy rain #Emergency,Manali
+T1473,Relief camp in Palampur reports shortage of shelter for 43 survivors #Emergency,Palampur
+T1474,"Medical camp in Jogindernagar running out of doctor, patients waiting #HelpNeeded",Jogindernagar
+T1475,Relief camp in Kullu reports shortage of medicine for 280 survivors #HelpNeeded,Kullu
+T1476,"Roads blocked in Keylong, residents need doctor ASAP #Relief",Keylong
+T1477,"Children and elderly trapped near Reckong Peo, requesting blankets urgently #Relief",Reckong Peo
+T1478,"Children and elderly trapped near Chamba, requesting shelter urgently #Relief",Chamba
+T1479,"Medical camp in Kangra running out of oxygen cylinders, patients waiting #disaster",Kangra
+T1480,Families displaced near Bilaspur require transport immediately #SOS,Bilaspur
+T1481,Families displaced near Rampur require sanitation kits immediately #HelpNeeded,Rampur
+T1482,"Children and elderly trapped near Sundernagar, requesting food urgently #FloodRelief",Sundernagar
+T1483,heavy rain has isolated villages near Reckong Peo. Require shelter immediately #disaster,Reckong Peo
+T1484,Volunteers requested in Baijnath. Need shelter after flash flood #Relief,Baijnath
+T1485,Volunteers requested in Rampur. Need shelter after storm #HimachalFloods,Rampur
+T1486,"155 people stranded after storm near Mandi, immediate medical supplies required #Emergency",Mandi
+T1487,landslide has isolated villages near Palampur. Require sanitation kits immediately #Rescue,Palampur
+T1488,"136 people stranded after landslide near Sundernagar, immediate medicine required #Rescue",Sundernagar
+T1489,"Medical camp in Dharamshala running out of food, patients waiting #disaster",Dharamshala
+T1490,Families displaced near Una require doctor immediately #Rescue,Una
+T1491,Families displaced near Bilaspur require rescue team immediately #Rescue,Bilaspur
+T1492,Relief camp in Solan reports shortage of fuel for 227 survivors #SOS,Solan
+T1493,"Medical camp in Mandi running out of transport, patients waiting #SOS",Mandi
+T1494,Urgent appeal from Bilaspur: need transport for nearly 256 affected people #Relief,Bilaspur
+T1495,"Medical camp in Shimla running out of shelter, patients waiting #SOS",Shimla
+T1496,Relief camp in Rohru reports shortage of transport for 91 survivors #HimachalFloods,Rohru
+T1497,Urgent appeal from Manali: need ambulance for nearly 201 affected people #Relief,Manali
+T1498,Families displaced near Hamirpur require blankets immediately #SOS,Hamirpur
+T1499,"Roads blocked in Una, residents need oxygen cylinders ASAP #disaster",Una
+T1500,Volunteers requested in Una. Need oxygen cylinders after flash flood #SOS,Una

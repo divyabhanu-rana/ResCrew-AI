@@ -1,0 +1,26 @@
+[
+  {
+    "id": "C001",
+    "input": "Family of 5 trapped on roof in Kullu, water rising fast, need rescue NOW",
+    "expected_type": "rescue",
+    "expected_urgency": "critical"
+  },
+  {
+    "id": "C002",
+    "input": "We've been without clean drinking water for 2 days near Mandi, about 40 people here",
+    "expected_type": "water",
+    "expected_urgency": "high"
+  },
+  {
+    "id": "C003",
+    "input": "Several elderly residents in Shimla need medical attention, running low on insulin",
+    "expected_type": "medical",
+    "expected_urgency": "high"
+  },
+  {
+    "id": "C004",
+    "input": "About 15 families near Dharamshala lost their homes, sleeping outside, need shelter urgently",
+    "expected_type": "shelter",
+    "expected_urgency": "high"
+  }
+]

@@ -1,0 +1,5 @@
+need_id,need_type,quantity,location,lat,lon,urgency,status
+N001,rescue,5,Kullu,31.9576,77.1095,critical,open
+N002,water,40,Mandi,31.7084,76.9319,high,open
+N003,medical,12,Shimla,31.1048,77.1734,high,open
+N004,shelter,15,Dharamshala,32.2190,76.3234,medium,open
